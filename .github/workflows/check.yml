@@ -27,6 +27,9 @@ jobs:
       - name: Build dist/content.json for the app
         if: github.event_name != 'pull_request'
         run: |
+          # build from the newest main, in case an earlier run already added a build commit
+          git fetch --depth=1 origin main
+          git checkout -B main origin/main
           node tools/validate.js . --out dist/content.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
