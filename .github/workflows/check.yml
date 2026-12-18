@@ -1,0 +1,39 @@
+name: Check and build
+
+# Checks every proposed change, and after a merge builds dist/content.json, the single file the app reads.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['dist/**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-${{ github.ref }}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check the guidance
+        run: node tools/validate.js .
+      - name: Build dist/content.json for the app
+        if: github.event_name != 'pull_request'
+        run: |
+          node tools/validate.js . --out dist/content.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/content.json
+          if git diff --cached --quiet; then
+            echo "dist/content.json is already up to date"
+          else
+            git commit -m "Build dist/content.json"
+            git push
+          fi
