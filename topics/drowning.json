@@ -1,0 +1,73 @@
+{
+  "id": "drowning",
+  "g": "life",
+  "sc": {
+    "adult": [
+      "dont",
+      "rescue",
+      "call",
+      "airway",
+      "cpr",
+      "warm"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "rescue",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Πνιγμός στο Νερό",
+      "steps": [
+        "Η δική σου ασφάλεια πρώτα: μην μπεις στο νερό αν δεν είσαι εκπαιδευμένος. Φώναξε για βοήθεια.",
+        "Πέτα του κάτι που επιπλέει (σωσίβιο, μπιτόνι, στρώμα) ή τείνε του κοντάρι ή σχοινί από τη στεριά.",
+        "Κάλεσε το 112 ή το 166.",
+        "Μόλις βγει, ξάπλωσέ τον ανάσκελα και έλεγξε αν αναπνέει.",
+        "Αν δεν αναπνέει: δώσε 5 εμφυσήσεις αν ξέρεις και συνέχισε με 30 συμπιέσεις – 2 εμφυσήσεις.",
+        "Αν αναπνέει: πλάγια θέση ασφαλείας, βγάλε τα βρεγμένα ρούχα και σκέπασέ τον ζεστά."
+      ],
+      "note": "Πριν κολλήσεις απινιδωτή, σκούπισε το στήθος. Όποιος κόντεψε να πνιγεί πρέπει να εξεταστεί στο νοσοκομείο, ακόμα κι αν νιώθει καλά — προβλήματα στην αναπνοή μπορεί να εμφανιστούν ώρες αργότερα."
+    },
+    "kid": {
+      "title": "Κάποιος Πνίγεται στο Νερό",
+      "steps": [
+        "Μην πηδήξεις στο νερό για να τον σώσεις — μπορεί να κινδυνέψεις κι εσύ.",
+        "Φώναξε δυνατά «ΒΟΗΘΕΙΑ!» σε έναν μεγάλο ή στον ναυαγοσώστη.",
+        "Πέτα του κάτι που επιπλέει: σωσίβιο, μπάλα, στρωματάκι.",
+        "Αν δεν υπάρχει μεγάλος, κάλεσε το 112."
+      ],
+      "note": "Κολυμπάμε πάντα με έναν μεγάλο κοντά μας."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Drowning",
+      "steps": [
+        "Your own safety first: do not enter the water unless you are trained. Shout for help.",
+        "Throw something that floats (lifebuoy, container, air bed) or reach out with a pole or rope from the shore.",
+        "Call 112 or 166.",
+        "Once they are out, lay them on their back and check whether they are breathing.",
+        "If not breathing: give 5 rescue breaths if you know how, then continue with 30 compressions – 2 breaths.",
+        "If breathing: recovery position, remove wet clothes and cover them warmly."
+      ],
+      "note": "Dry the chest before attaching an AED. Anyone who has nearly drowned must be checked in hospital even if they feel fine — breathing problems can appear hours later."
+    },
+    "kid": {
+      "title": "Someone in Trouble in Water",
+      "steps": [
+        "Don't jump in to save them — you could get into danger too.",
+        "Shout 'HELP!' loudly to a grown-up or the lifeguard.",
+        "Throw something that floats: a ring, a ball, an air bed.",
+        "If there is no grown-up, call 112."
+      ],
+      "note": "We always swim with a grown-up nearby."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 1
+}

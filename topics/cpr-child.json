@@ -1,0 +1,73 @@
+{
+  "id": "cpr-child",
+  "el": {
+    "adult": {
+      "title": "ΚΑΡΠΑ σε Παιδί & Βρέφος",
+      "steps": [
+        "Άγγιξε το παιδί και φώναξέ το — σε βρέφος, χάιδεψε τις πατούσες. Αν δεν αντιδρά, φώναξε δυνατά για βοήθεια.",
+        "Άνοιξε τον αεραγωγό: σε βρέφος κράτα το κεφάλι ίσιο, σε παιδί γείρε το ελαφρά πίσω και σήκωσε το πιγούνι. Έλεγξε την αναπνοή έως 10 δευτερόλεπτα.",
+        "Αν δεν αναπνέει φυσιολογικά, δώσε 5 αρχικές εμφυσήσεις. Σε βρέφος καλύπτεις με το στόμα σου μαζί τη μύτη και το στόμα του.",
+        "Κάνε 30 θωρακικές συμπιέσεις στο κάτω μισό του στέρνου, 100 έως 120 το λεπτό: σε βρέφος με τους δύο αντίχειρες και τα χέρια γύρω από το στήθος του (ή με δύο δάχτυλα), βάθος περίπου 4 εκ.· σε παιδί με τη βάση της μίας ή των δύο παλαμών, βάθος περίπου 5 εκ.",
+        "Συνέχισε με 2 εμφυσήσεις και 30 συμπιέσεις. Κάλεσε το 112 με ανοιχτή ακρόαση χωρίς να σταματήσεις· αν είσαι μόνος χωρίς κινητό, κάνε πρώτα 1 λεπτό ΚΑΡΠΑ και μετά πήγαινε για βοήθεια.",
+        "Συνέχισε μέχρι να αντιδράσει ή να έρθουν οι διασώστες. Αν έρθει απινιδωτής, χρησιμοποίησέ τον — με παιδικά ηλεκτρόδια, αν έχει."
+      ],
+      "note": "Στα παιδιά η ανακοπή οφείλεται συνήθως σε έλλειψη οξυγόνου, γι' αυτό ξεκινάμε με εμφυσήσεις. Αν δεν μπορείς να δώσεις εμφυσήσεις, κάνε μόνο συμπιέσεις — είναι πολύ καλύτερο από το τίποτα."
+    },
+    "kid": {
+      "title": "Παιδί ή Μωρό Δεν Ξυπνάει",
+      "steps": [
+        "Αν ένα μωρό ή ένα παιδί δεν ξυπνάει και δεν αναπνέει, είναι πολύ σοβαρό.",
+        "Φώναξε αμέσως έναν μεγάλο.",
+        "Αν είσαι μόνος/η, κάλεσε το 112 και βάλε ανοιχτή ακρόαση.",
+        "Μείνε κοντά και κάνε ό,τι σου λέει ο διασώστης στο τηλέφωνο."
+      ],
+      "note": "Ο διασώστης στο τηλέφωνο μπορεί να σε καθοδηγήσει βήμα-βήμα. Μην κλείσεις."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "CPR for a Child or Baby",
+      "steps": [
+        "Touch the child and call their name — for a baby, stroke the soles of the feet. If there is no response, shout loudly for help.",
+        "Open the airway: for a baby keep the head level; for a child tilt it slightly back and lift the chin. Check breathing for up to 10 seconds.",
+        "If they are not breathing normally, give 5 initial rescue breaths. For a baby, cover both the nose and the mouth with your mouth.",
+        "Give 30 chest compressions on the lower half of the breastbone, 100 to 120 per minute: for a baby with both thumbs and your hands around the chest (or two fingers), about 4 cm deep; for a child with the heel of one or both hands, about 5 cm deep.",
+        "Continue with 2 breaths and 30 compressions. Call 112 on speaker without stopping; if you are alone with no phone, do 1 minute of CPR first, then go for help.",
+        "Keep going until they respond or help arrives. If a defibrillator arrives, use it — with child pads if it has them."
+      ],
+      "note": "In children, cardiac arrest is usually caused by lack of oxygen, which is why we start with rescue breaths. If you cannot give breaths, do compressions only — that is far better than nothing."
+    },
+    "kid": {
+      "title": "A Child or Baby Won't Wake Up",
+      "steps": [
+        "If a baby or child won't wake up and isn't breathing, it is very serious.",
+        "Shout for a grown-up straight away.",
+        "If you are alone, call 112 and put the phone on speaker.",
+        "Stay close and do what the person on the phone tells you."
+      ],
+      "note": "The person on the phone can guide you step by step. Don't hang up."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "check",
+      "airway",
+      "airway",
+      "babycpr",
+      "call",
+      "aed"
+    ],
+    "kid": [
+      "check",
+      "tell",
+      "call",
+      "calm"
+    ]
+  },
+  "th": 3,
+  "src": [
+    "ercpls",
+    "ifrc"
+  ]
+}

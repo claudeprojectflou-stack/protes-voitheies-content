@@ -1,0 +1,184 @@
+{
+  "id": "kit-home",
+  "g": "kit",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "house",
+      "checklist",
+      "storage",
+      "expiry",
+      "call"
+    ],
+    "kid": [
+      "house",
+      "tell",
+      "dont",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Φαρμακείο Σπιτιού",
+      "steps": [
+        "Βάλε τα υλικά σε ένα κουτί που κλείνει καλά, σε δροσερό και στεγνό μέρος, ψηλά και μακριά από παιδιά. Όχι στο μπάνιο ή στην κουζίνα.",
+        "Τσέκαρε στη λίστα παρακάτω ό,τι έχεις. Με ένα κουμπί βγαίνει η λίστα για αγορά.",
+        "Κράτα τα φάρμακα στη συσκευασία τους, μαζί με το φύλλο οδηγιών.",
+        "Κάθε 6 μήνες έλεγξε τις λήξεις και συμπλήρωσε ό,τι χρησιμοποιήθηκε.",
+        "Γράψε στο καπάκι τα τηλέφωνα: 112, 166 και Κέντρο Δηλητηριάσεων 210 7793777."
+      ],
+      "note": "Μη δίνεις φάρμακα χωρίς οδηγία γιατρού ή φαρμακοποιού, και ποτέ ασπιρίνη σε παιδιά."
+    },
+    "kid": {
+      "title": "Το Φαρμακείο του Σπιτιού",
+      "steps": [
+        "Μάθε πού είναι το φαρμακείο στο σπίτι σας.",
+        "Αν χτυπήσεις, πες το σε έναν μεγάλο να φέρει το φαρμακείο.",
+        "Τα φάρμακα δεν τα ανοίγουμε μόνοι μας.",
+        "Τα τηλέφωνα είναι γραμμένα στο καπάκι: 112 για βοήθεια."
+      ],
+      "note": "Ένα τσιρότο και μια γάζα θέλουν πάντα πρώτα καθαρά χέρια."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Home First-Aid Kit",
+      "steps": [
+        "Keep the supplies in a box that closes well, somewhere cool and dry, up high and out of children's reach. Not in the bathroom or kitchen.",
+        "Tick off what you have in the list below. One button makes a shopping list of what's missing.",
+        "Keep medicines in their packs, with the leaflet.",
+        "Every 6 months check expiry dates and replace whatever was used.",
+        "Write the numbers on the lid: 112, 166 and the Poison Centre 210 7793777."
+      ],
+      "note": "Don't give medicines without advice from a doctor or pharmacist, and never give aspirin to children."
+    },
+    "kid": {
+      "title": "Our Home Kit",
+      "steps": [
+        "Learn where the first-aid kit is at home.",
+        "If you get hurt, ask a grown-up to bring the kit.",
+        "We never open medicines on our own.",
+        "The numbers are on the lid: 112 for help."
+      ],
+      "note": "Before a plaster or a bandage, clean hands come first."
+    }
+  },
+  "list": {
+    "el": [
+      {
+        "h": "Επίδεσμοι & γάζες",
+        "items": [
+          "Αποστειρωμένες γάζες 10×10 εκ.",
+          "Τσιρότα σε διάφορα μεγέθη",
+          "Ελαστικοί επίδεσμοι 6 και 8 εκ.",
+          "Τριγωνικός επίδεσμος",
+          "Λευκοπλάστ",
+          "Αποστειρωμένο επίθεμα για εγκαύματα",
+          "Μεγάλο επίθεμα πίεσης για αιμορραγία"
+        ]
+      },
+      {
+        "h": "Εργαλεία",
+        "items": [
+          "Γάντια μιας χρήσης",
+          "Ψαλίδι με στρογγυλή μύτη",
+          "Τσιμπιδάκι",
+          "Παραμάνες",
+          "Ψηφιακό θερμόμετρο",
+          "Μάσκα για τεχνητή αναπνοή",
+          "Φακός με μπαταρίες",
+          "Ισοθερμική κουβέρτα"
+        ]
+      },
+      {
+        "h": "Καθαρισμός & φροντίδα",
+        "items": [
+          "Φυσιολογικός ορός σε αμπούλες",
+          "Αντισηπτικό διάλυμα",
+          "Μαντηλάκια καθαρισμού",
+          "Ψυχρά επιθέματα στιγμιαίου πάγου",
+          "Κρέμα για τσιμπήματα και φαγούρα",
+          "Γέλη για ηλιακά εγκαύματα"
+        ]
+      },
+      {
+        "h": "Φάρμακα (με οδηγία γιατρού ή φαρμακοποιού)",
+        "items": [
+          "Παυσίπονο / αντιπυρετικό",
+          "Αντιισταμινικό",
+          "Ορός ενυδάτωσης για διάρροια ή εμετό",
+          "Τα προσωπικά φάρμακα της οικογένειας",
+          "Ταμπλέτες γλυκόζης (αν κάποιος έχει διαβήτη)"
+        ]
+      },
+      {
+        "h": "Χαρτιά",
+        "items": [
+          "Λίστα με φάρμακα και αλλεργίες κάθε μέλους",
+          "Τηλέφωνα έκτακτης ανάγκης",
+          "Οδηγός πρώτων βοηθειών"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Bandages & dressings",
+        "items": [
+          "Sterile gauze pads 10×10 cm",
+          "Plasters in various sizes",
+          "Elastic bandages 6 and 8 cm",
+          "Triangular bandage",
+          "Adhesive tape",
+          "Sterile burn dressing",
+          "Large pressure dressing for bleeding"
+        ]
+      },
+      {
+        "h": "Tools",
+        "items": [
+          "Disposable gloves",
+          "Round-tip scissors",
+          "Tweezers",
+          "Safety pins",
+          "Digital thermometer",
+          "CPR face shield",
+          "Torch with batteries",
+          "Foil emergency blanket"
+        ]
+      },
+      {
+        "h": "Cleaning & care",
+        "items": [
+          "Saline in single-use vials",
+          "Antiseptic solution",
+          "Cleansing wipes",
+          "Instant cold packs",
+          "Cream for stings and itching",
+          "After-sun gel for sunburn"
+        ]
+      },
+      {
+        "h": "Medicines (on doctor's or pharmacist's advice)",
+        "items": [
+          "Pain reliever / fever reducer",
+          "Antihistamine",
+          "Oral rehydration salts",
+          "The family's own medicines",
+          "Glucose tablets (if someone has diabetes)"
+        ]
+      },
+      {
+        "h": "Papers",
+        "items": [
+          "List of each person's medicines and allergies",
+          "Emergency phone numbers",
+          "First-aid guide"
+        ]
+      }
+    ]
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ]
+}

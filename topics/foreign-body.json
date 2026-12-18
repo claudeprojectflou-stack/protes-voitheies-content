@@ -1,0 +1,73 @@
+{
+  "id": "foreign-body",
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "dont",
+      "eye",
+      "rinse20",
+      "dab",
+      "dont",
+      "doctor"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "eye",
+      "doctor"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Ξένο Σώμα σε Μάτι, Αυτί ή Μύτη",
+      "steps": [
+        "Μάτι: μην το τρίβεις, όσο κι αν ενοχλεί.",
+        "Ξέπλυνέ το με καθαρό νερό από την εσωτερική γωνία προς τα έξω, ή ανοιγόκλεισέ το μέσα σε νερό.",
+        "Αν μπήκε χημικό, ξέπλυνε συνεχώς με άφθονο νερό για τουλάχιστον 20 λεπτά και κάλεσε βοήθεια.",
+        "Αν κάτι είναι καρφωμένο στο μάτι, μην το βγάλεις. Κάλυψε χαλαρά και πήγαινε αμέσως σε γιατρό.",
+        "Αυτί και μύτη: όχι μπατονέτες ή τσιμπιδάκια. Βγάλ' το μόνο αν προεξέχει. Για τη μύτη, φύσηξε κρατώντας κλειστό το άλλο ρουθούνι.",
+        "Πήγαινε σε γιατρό αν δεν βγαίνει, αν επηρεάζεται η όραση ή η ακοή, ή αν είναι μπαταρία ή όσπριο."
+      ],
+      "note": "Κάτι σφηνωμένο στο αυτί, ακόμα και έντομο: μην προσπαθήσεις να το βγάλεις — πήγαινε σε γιατρό. Αγκίδες στο δέρμα βγαίνουν προς την κατεύθυνση που μπήκαν· έλεγξε το αντιτετανικό. Κόκαλο ψαριού που δεν βγαίνει ή κατάποση αιχμηρού αντικειμένου: πήγαινε σε γιατρό."
+    },
+    "kid": {
+      "title": "Κάτι Μπήκε στο Μάτι, στο Αυτί ή στη Μύτη",
+      "steps": [
+        "Μην τρίβεις το μάτι σου και μη βάζεις δάχτυλα σε αυτί ή μύτη.",
+        "Πες το αμέσως σε έναν μεγάλο.",
+        "Ο μεγάλος θα ξεπλύνει το μάτι σου με καθαρό νερό.",
+        "Αν δεν βγαίνει, θα πάτε μαζί στον γιατρό."
+      ],
+      "note": "Δεν βάζουμε ποτέ μικρά πράγματα στη μύτη ή στα αυτιά μας."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Object in Eye, Ear or Nose",
+      "steps": [
+        "Eye: do not rub it, however irritating it is.",
+        "Rinse with clean water from the inner corner outward, or blink the eye open and shut under water.",
+        "If a chemical got in, rinse continuously with plenty of water for at least 20 minutes and call for help.",
+        "If something is stuck in the eye, do not remove it. Cover loosely and get medical help immediately.",
+        "Ear and nose: no cotton buds or tweezers. Remove it only if it is sticking out. For the nose, blow while holding the other nostril closed.",
+        "See a doctor if it won't come out, if sight or hearing is affected, or if it is a button battery or a bean."
+      ],
+      "note": "Something stuck in the ear, even an insect: don't try to remove it — see a doctor. Splinters come out in the direction they went in; check tetanus cover. A fish bone that won't come out, or a swallowed sharp object: see a doctor."
+    },
+    "kid": {
+      "title": "Something in Your Eye, Ear or Nose",
+      "steps": [
+        "Don't rub your eye and don't put fingers in your ear or nose.",
+        "Tell a grown-up straight away.",
+        "The grown-up will rinse your eye with clean water.",
+        "If it won't come out, you'll go to the doctor together."
+      ],
+      "note": "We never put small things in our nose or ears."
+    }
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 1
+}

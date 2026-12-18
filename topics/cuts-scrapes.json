@@ -1,0 +1,75 @@
+{
+  "id": "cuts-scrapes",
+  "el": {
+    "adult": {
+      "title": "Κοψίματα & Γρατζουνιές",
+      "steps": [
+        "Πλύνε τα χέρια σου, μετά ξέπλυνε απαλά την πληγή με καθαρό τρεχούμενο νερό.",
+        "Αφαίρεσε τυχόν βρομιά και στέγνωσε το σημείο με καθαρό ύφασμα.",
+        "Αν το ξέπλυνες καλά με καθαρό νερό, δεν χρειάζεται αντισηπτικό. Μη βάζεις οινόπνευμα ή οξυζενέ.",
+        "Κάλυψε με αποστειρωμένο επίθεμα ή τσιρότο.",
+        "Άλλαζε το επίθεμα καθημερινά και πρόσεξε για κοκκίνισμα, πρήξιμο ή πύον.",
+        "Επισκέψου γιατρό αν η πληγή είναι βαθιά, δεν σταματά να αιμορραγεί, ή δείχνει σημάδια μόλυνσης."
+      ],
+      "note": "Αντιτετανικό: χρειάζεται αναμνηστική δόση αν πέρασαν πάνω από 5 χρόνια για βρόμικη πληγή ή 10 χρόνια για καθαρή. Αν δεν θυμάσαι, ρώτα γιατρό."
+    },
+    "kid": {
+      "title": "Κοψίματα & Γρατζουνιές",
+      "steps": [
+        "Πες σε έναν μεγάλο ότι χτύπησες.",
+        "Πλύνε απαλά το σημείο με καθαρό νερό.",
+        "Στέγνωσέ το με καθαρή πετσέτα — χωρίς τρίψιμο!",
+        "Βάλε τσιρότο αν σου πει κάποιος μεγάλος ότι μπορείς.",
+        "Κράτα το καθαρό και πες σε έναν μεγάλο αν αρχίσει να πονάει περισσότερο ή γίνει κόκκινο και πρησμένο."
+      ],
+      "note": "Είναι φυσιολογικό να φοβάσαι λίγο — ένα τσιρότο με το αγαπημένο σου χρώμα μπορεί να βοηθήσει!"
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Cuts & Scrapes",
+      "steps": [
+        "Wash your hands, then rinse the wound gently under clean running water.",
+        "Remove any visible dirt and pat the area dry with a clean cloth.",
+        "If you rinsed it well with clean water, no antiseptic is needed. Don't use alcohol or hydrogen peroxide.",
+        "Cover with a sterile adhesive bandage or dressing.",
+        "Change the dressing daily and watch for redness, swelling, or pus.",
+        "See a doctor if the cut is deep, won't stop bleeding, or shows signs of infection."
+      ],
+      "note": "Tetanus: a booster is needed if it's been more than 5 years for a dirty wound or 10 years for a clean one. If you're not sure, ask a doctor."
+    },
+    "kid": {
+      "title": "Cuts & Scrapes",
+      "steps": [
+        "Tell a grown-up you got a cut or scrape.",
+        "Wash the spot gently with clean water.",
+        "Pat it dry with a clean towel — no rubbing!",
+        "Put a plaster (band-aid) on it if a grown-up says it's okay.",
+        "Keep it clean and tell a grown-up if it starts to hurt more or looks red and puffy."
+      ],
+      "note": "It's okay to feel a little scared — a cool plaster with your favorite color can help!"
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "wash",
+      "dab",
+      "dont",
+      "plaster",
+      "watch",
+      "doctor"
+    ],
+    "kid": [
+      "tell",
+      "wash",
+      "dab",
+      "plaster",
+      "watch"
+    ]
+  },
+  "src": [
+    "ifrc"
+  ],
+  "th": 3
+}

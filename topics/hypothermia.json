@@ -1,0 +1,73 @@
+{
+  "id": "hypothermia",
+  "g": "env",
+  "sc": {
+    "adult": [
+      "calm",
+      "warm",
+      "mug",
+      "dont",
+      "warmwater",
+      "call"
+    ],
+    "kid": [
+      "tell",
+      "warm",
+      "mug",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Υποθερμία & Κρυοπαγήματα",
+      "steps": [
+        "Μετάφερέ τον απαλά σε ζεστό, προστατευμένο χώρο. Οι απότομες κινήσεις μπορεί να προκαλέσουν αρρυθμία.",
+        "Βγάλε τα βρεγμένα ρούχα, προστάτεψέ τον από τον αέρα, βάλε μόνωση ανάμεσα σε αυτόν και το κρύο έδαφος και τύλιξέ τον με κουβέρτες ή ισοθερμική κουβέρτα, μαζί και το κεφάλι.",
+        "Αν είναι ξύπνιος, δώσε ζεστά γλυκά ροφήματα και τροφή με ενέργεια.",
+        "Όχι αλκοόλ, όχι τρίψιμο, όχι απευθείας πηγή θερμότητας (σόμπα, ζεστό μπάνιο).",
+        "Κρυοπάγημα: μόνο αν δεν υπάρχει κίνδυνος να ξαναπαγώσει, βύθισε το μέλος σε νερό 37–39°C για περίπου 30 λεπτά. Μην το τρίψεις, μη σπάσεις φουσκάλες, κάλυψε χαλαρά.",
+        "Κάλεσε το 112 αν είναι μπερδεμένος, νυσταγμένος, αν σταματήσει το ρίγος ή αν χάσει τις αισθήσεις του."
+      ],
+      "note": "Υποθερμία είναι η πτώση της θερμοκρασίας του σώματος κάτω από τους 35°C. Ηλικιωμένοι και παιδιά κινδυνεύουν περισσότερο."
+    },
+    "kid": {
+      "title": "Πολύ Κρύο",
+      "steps": [
+        "Αν τρέμεις πολύ ή δεν νιώθεις τα δάχτυλά σου, πες το σε έναν μεγάλο.",
+        "Πήγαινε σε ζεστό μέρος, βγάλε τα βρεγμένα ρούχα και τυλίξου με κουβέρτα.",
+        "Πιες κάτι ζεστό.",
+        "Αν ένας φίλος νυστάζει πολύ από το κρύο ή μιλάει περίεργα, χρειάζεται 112."
+      ],
+      "note": "Στο κρύο φοράμε σκούφο, γάντια και στεγνά ρούχα."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Hypothermia & Frostbite",
+      "steps": [
+        "Move them gently to a warm, sheltered place. Rough handling can trigger a dangerous heart rhythm.",
+        "Remove wet clothing, shield them from the wind, put insulation between them and the cold ground, and wrap them in blankets or a foil blanket, including the head.",
+        "If they are awake, give warm sweet drinks and high-energy food.",
+        "No alcohol, no rubbing, no direct heat source (heater, hot bath).",
+        "Frostbite: only if there's no risk of it refreezing, put the part in water at 37–39°C for about 30 minutes. Don't rub it, don't burst blisters, cover it loosely.",
+        "Call 112 if they are confused, drowsy, stop shivering or become unresponsive."
+      ],
+      "note": "Hypothermia is a body temperature below 35°C. Older people and children are most at risk."
+    },
+    "kid": {
+      "title": "Too Cold",
+      "steps": [
+        "If you are shivering a lot or can't feel your fingers, tell a grown-up.",
+        "Go somewhere warm, take off wet clothes and wrap up in a blanket.",
+        "Drink something warm.",
+        "If a friend gets very sleepy from the cold or talks strangely, they need 112."
+      ],
+      "note": "In the cold we wear a hat, gloves and dry clothes."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 1
+}

@@ -1,0 +1,165 @@
+{
+  "id": "kit-outdoor",
+  "g": "kit",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "backpack",
+      "checklist",
+      "call",
+      "warm"
+    ],
+    "kid": [
+      "backpack",
+      "tell",
+      "drink",
+      "warm"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Φαρμακείο για Βουνό & Πεζοπορία",
+      "steps": [
+        "Προσάρμοσε το φαρμακείο στη διαδρομή: πόσοι είστε, πόσες ώρες, πόσο μακριά από δρόμο και τι καιρό θα έχει.",
+        "Βάλ' το σε αδιάβροχη θήκη, στο πάνω μέρος του σακιδίου, και πες στην ομάδα πού είναι.",
+        "Πάρε φορτισμένο κινητό και power bank. Πριν φύγεις, πες σε κάποιον τη διαδρομή και πότε θα γυρίσεις.",
+        "Σε ατύχημα κάλεσε το 112, που ειδοποιεί και τη διάσωση. Κράτα τον τραυματία ζεστό με την ισοθερμική κουβέρτα, πάνω από ρούχα και από κάτω μόνωση από το έδαφος."
+      ],
+      "note": "Στο βουνό η βοήθεια αργεί. Ένα σεμινάριο πρώτων βοηθειών σε περιβάλλον βουνού αξίζει όσο ολόκληρο το φαρμακείο."
+    },
+    "kid": {
+      "title": "Στην Εκδρομή",
+      "steps": [
+        "Στην εκδρομή ο μεγάλος έχει φαρμακείο στο σακίδιο.",
+        "Αν χτυπήσεις ή σε τσιμπήσει κάτι, πες το αμέσως.",
+        "Πίνε νερό συχνά και φόρα καπέλο.",
+        "Αν χαθείς, μείνε εκεί που είσαι και φύσα τη σφυρίχτρα."
+      ],
+      "note": "Πάρε μαζί σου μια σφυρίχτρα και ένα ζεστό ρούχο."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Hiking & Mountain Kit",
+      "steps": [
+        "Match the kit to the route: how many of you, how many hours, how far from a road, and what weather to expect.",
+        "Keep it in a waterproof bag at the top of your pack, and tell the group where it is.",
+        "Take a charged phone and a power bank. Before you leave, tell someone your route and when you'll be back.",
+        "In an accident call 112, which also alerts rescue. Keep the injured person warm with the foil blanket over their clothes and insulation from the ground underneath."
+      ],
+      "note": "In the mountains help takes time. A wilderness first-aid course is worth as much as the whole kit."
+    },
+    "kid": {
+      "title": "On a Hike",
+      "steps": [
+        "On a hike the grown-up carries a first-aid kit in the backpack.",
+        "If you get hurt or something stings you, say so straight away.",
+        "Drink water often and wear a hat.",
+        "If you get lost, stay where you are and blow your whistle."
+      ],
+      "note": "Take a whistle and a warm layer with you."
+    }
+  },
+  "list": {
+    "el": [
+      {
+        "h": "Τραύματα",
+        "items": [
+          "Τσιρότα και επιθέματα για φουσκάλες",
+          "Αποστειρωμένες γάζες",
+          "Ελαστικός επίδεσμος",
+          "Τριγωνικός επίδεσμος",
+          "Ταινία (λευκοπλάστ)",
+          "Αντισηπτικά μαντηλάκια",
+          "Φυσιολογικός ορός σε αμπούλες",
+          "Μεγάλο επίθεμα πίεσης για αιμορραγία"
+        ]
+      },
+      {
+        "h": "Εργαλεία",
+        "items": [
+          "Γάντια μιας χρήσης",
+          "Ψαλίδι ή σουγιάς",
+          "Τσιμπιδάκι για τσιμπούρια και αγκάθια",
+          "Παραμάνες",
+          "Ισοθερμική κουβέρτα",
+          "Σφυρίχτρα",
+          "Φακός κεφαλής",
+          "Ευλύγιστος νάρθηκας"
+        ]
+      },
+      {
+        "h": "Φάρμακα & φροντίδα",
+        "items": [
+          "Παυσίπονο",
+          "Αντιισταμινικό",
+          "Τα προσωπικά φάρμακα (και αυτοέγχυση επινεφρίνης όποιος έχει)",
+          "Ταμπλέτες γλυκόζης ή κάτι γλυκό",
+          "Αντηλιακό και για τα χείλη",
+          "Εντομοαπωθητικό",
+          "Αλάτια ενυδάτωσης"
+        ]
+      },
+      {
+        "h": "Επικοινωνία",
+        "items": [
+          "Φορτισμένο κινητό και power bank",
+          "Χάρτης ή διαδρομή αποθηκευμένη offline",
+          "Τηλέφωνα: 112 και 199"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Wounds",
+        "items": [
+          "Plasters and blister dressings",
+          "Sterile gauze pads",
+          "Elastic bandage",
+          "Triangular bandage",
+          "Adhesive tape",
+          "Antiseptic wipes",
+          "Saline vials",
+          "Large pressure dressing for bleeding"
+        ]
+      },
+      {
+        "h": "Tools",
+        "items": [
+          "Disposable gloves",
+          "Scissors or knife",
+          "Tweezers for ticks and thorns",
+          "Safety pins",
+          "Foil emergency blanket",
+          "Whistle",
+          "Head torch",
+          "Flexible splint"
+        ]
+      },
+      {
+        "h": "Medicines & care",
+        "items": [
+          "Pain reliever",
+          "Antihistamine",
+          "Personal medicines (and an adrenaline pen if prescribed)",
+          "Glucose tablets or something sweet",
+          "Sunscreen and lip balm",
+          "Insect repellent",
+          "Oral rehydration salts"
+        ]
+      },
+      {
+        "h": "Communication",
+        "items": [
+          "Charged phone and power bank",
+          "Map or route saved offline",
+          "Numbers: 112 and 199"
+        ]
+      }
+    ]
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ]
+}

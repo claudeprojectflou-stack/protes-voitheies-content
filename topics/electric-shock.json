@@ -1,0 +1,73 @@
+{
+  "id": "electric-shock",
+  "g": "life",
+  "sc": {
+    "adult": [
+      "dont",
+      "power",
+      "stick",
+      "call",
+      "cpr",
+      "doctor"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "call",
+      "calm"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Ηλεκτροπληξία",
+      "steps": [
+        "Μην τον αγγίξεις όσο είναι σε επαφή με το ρεύμα — θα χτυπηθείς κι εσύ.",
+        "Κόψε το ρεύμα από τον γενικό διακόπτη ή βγάλε το φις.",
+        "Αν δεν γίνεται, πάτησε σε στεγνό μονωτικό υλικό και σπρώξε το καλώδιο με στεγνό ξύλινο ή πλαστικό αντικείμενο (π.χ. σκουπόξυλο).",
+        "Κάλεσε το 112 ή το 166. Σε καλώδια υψηλής τάσης μείνε μακριά και περίμενε τους ειδικούς.",
+        "Έλεγξε αν αναπνέει. Αν όχι, ξεκίνα ΚΑΡΠΑ και ζήτα απινιδωτή.",
+        "Δρόσισε και κάλυψε τα εγκαύματα. Χρειάζεται πάντα νοσοκομείο, ακόμα κι αν νιώθει καλά."
+      ],
+      "note": "Το ρεύμα μπορεί να προκαλέσει αρρυθμίες ώρες μετά. Τα εξωτερικά εγκαύματα συχνά είναι μικρότερα από τη βλάβη στο εσωτερικό."
+    },
+    "kid": {
+      "title": "Ηλεκτρικό Ρεύμα",
+      "steps": [
+        "Μην αγγίξεις κάποιον που τον «κρατάει» το ρεύμα, ούτε καλώδια και πρίζες.",
+        "Φώναξε αμέσως έναν μεγάλο για να κλείσει το ρεύμα.",
+        "Αν δεν υπάρχει μεγάλος, κάλεσε το 112.",
+        "Μείνε μακριά και περίμενε τη βοήθεια."
+      ],
+      "note": "Ποτέ δεν πιάνουμε πρίζες και συσκευές με βρεγμένα χέρια."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Electric Shock",
+      "steps": [
+        "Do not touch them while they are still in contact with the current — you will be shocked too.",
+        "Cut the power at the main switch or pull the plug.",
+        "If you can't, stand on dry insulating material and push the cable away with a dry wooden or plastic object (such as a broom handle).",
+        "Call 112 or 166. With high-voltage lines, stay well back and wait for the specialists.",
+        "Check for breathing. If absent, start CPR and ask for a defibrillator.",
+        "Cool and cover any burns. Hospital is always needed, even if they feel fine."
+      ],
+      "note": "The current can cause heart rhythm problems hours later. Surface burns are often smaller than the damage inside."
+    },
+    "kid": {
+      "title": "Electric Shock",
+      "steps": [
+        "Don't touch someone who is 'stuck' to electricity, or any cables and sockets.",
+        "Shout for a grown-up right away to switch the power off.",
+        "If there is no grown-up, call 112.",
+        "Stay back and wait for help."
+      ],
+      "note": "We never touch sockets or appliances with wet hands."
+    }
+  },
+  "src": [
+    "ifrc",
+    "ercbls"
+  ],
+  "th": 1
+}

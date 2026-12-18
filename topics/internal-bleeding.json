@@ -1,0 +1,73 @@
+{
+  "id": "internal-bleeding",
+  "el": {
+    "adult": {
+      "title": "Εσωτερική Αιμορραγία & Σοκ",
+      "steps": [
+        "Υποψιάσου εσωτερική αιμορραγία μετά από χτύπημα, πτώση ή τροχαίο αν δεις χλωμό, κρύο και ιδρωμένο δέρμα, γρήγορο και αδύναμο σφυγμό, ζάλη, δίψα, ανησυχία ή πρησμένη και σκληρή κοιλιά.",
+        "Κάλεσε αμέσως το 112 ή το 166.",
+        "Ξάπλωσέ τον ανάσκελα και κράτα τον ακίνητο. Αν χτύπησε στο στήθος και δυσκολεύεται να αναπνεύσει, άφησέ τον σε μισοκαθιστή θέση.",
+        "Χαλάρωσε τα σφιχτά ρούχα και σκέπασέ τον για να μην κρυώσει.",
+        "Μην του δώσεις τίποτα να φάει ή να πιει, ούτε νερό.",
+        "Έλεγχε αναπνοή και αντίδραση κάθε λίγα λεπτά. Αν σταματήσει να αναπνέει, ξεκίνα ΚΑΡΠΑ."
+      ],
+      "note": "Η εσωτερική αιμορραγία δεν φαίνεται, αλλά μπορεί να είναι πιο επικίνδυνη από την εξωτερική. Μετά από τροχαίο, πτώση από ύψος ή δυνατό χτύπημα στην κοιλιά, πήγαινε πάντα σε νοσοκομείο."
+    },
+    "kid": {
+      "title": "Αιμορραγία Που Δεν Φαίνεται",
+      "steps": [
+        "Αν κάποιος χτύπησε δυνατά και μετά γίνεται χλωμός, ιδρώνει και ζαλίζεται, μπορεί να αιμορραγεί μέσα του.",
+        "Φώναξε αμέσως έναν μεγάλο ή κάλεσε το 112.",
+        "Βοήθησέ τον να μείνει ξαπλωμένος και σκέπασέ τον.",
+        "Μην του δώσεις να φάει ή να πιει."
+      ],
+      "note": "Ακόμα κι αν δεν φαίνεται αίμα, ένα δυνατό χτύπημα στην κοιλιά πρέπει να το δει γιατρός."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Internal Bleeding & Shock",
+      "steps": [
+        "Suspect internal bleeding after a blow, fall or crash if you see pale, cold, sweaty skin, a fast and weak pulse, dizziness, thirst, restlessness, or a swollen, hard belly.",
+        "Call 112 or 166 immediately.",
+        "Lay them on their back and keep them still. If they were hit in the chest and find it hard to breathe, let them half-sit instead.",
+        "Loosen tight clothing and cover them so they don't get cold.",
+        "Give them nothing to eat or drink, not even water.",
+        "Check breathing and response every few minutes. If they stop breathing, start CPR."
+      ],
+      "note": "Internal bleeding can't be seen but can be more dangerous than external bleeding. After a car crash, a fall from height or a hard blow to the belly, always go to hospital."
+    },
+    "kid": {
+      "title": "Bleeding You Can't See",
+      "steps": [
+        "If someone had a hard knock and then turns pale, sweaty and dizzy, they may be bleeding inside.",
+        "Get a grown-up straight away or call 112.",
+        "Help them stay lying down and cover them up.",
+        "Don't give them anything to eat or drink."
+      ],
+      "note": "Even if you can't see blood, a hard knock to the tummy must be checked by a doctor."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "watch",
+      "call",
+      "lie",
+      "warm",
+      "dont",
+      "cpr"
+    ],
+    "kid": [
+      "watch",
+      "call",
+      "warm",
+      "dont"
+    ]
+  },
+  "th": 0,
+  "src": [
+    "ifrc",
+    "ercfa"
+  ]
+}

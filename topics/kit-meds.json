@@ -1,0 +1,66 @@
+{
+  "id": "kit-meds",
+  "g": "kit",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "storage",
+      "pills",
+      "expiry",
+      "recycle",
+      "dont"
+    ],
+    "kid": [
+      "storage",
+      "dont",
+      "recycle"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Φύλαξη & Απόρριψη Φαρμάκων",
+      "steps": [
+        "Φύλαξε τα φάρμακα σε δροσερό, στεγνό και σκοτεινό μέρος, κάτω από 25 °C. Όχι στο μπάνιο, στην κουζίνα ή στο αυτοκίνητο. Στο ψυγείο μόνο όσα το γράφουν.",
+        "Κράτα τα στο κουτί τους με το φύλλο οδηγιών. Γράψε πάνω πότε άνοιξες σιρόπια, σταγόνες και κρέμες, γιατί πολλά λήγουν λίγες εβδομάδες μετά το άνοιγμα.",
+        "Μία φορά τον χρόνο άδειασε το φαρμακείο και έλεγξε λήξεις, χρώμα και μυρωδιά.",
+        "Τα ληγμένα δεν τα πετάμε στα σκουπίδια ή στην τουαλέτα. Τα πηγαίνουμε στους κάδους συλλογής των φαρμακείων.",
+        "Μην παίρνεις και μη δίνεις φάρμακα άλλου ανθρώπου, ούτε αντιβιοτικά χωρίς συνταγή."
+      ],
+      "note": "Φάρμακα που δεν έχουν λήξει και δεν χρειάζεσαι μπορούν συχνά να δοθούν σε κοινωνικά φαρμακεία· ρώτα στον δήμο σου."
+    },
+    "kid": {
+      "title": "Πού Μένουν τα Φάρμακα",
+      "steps": [
+        "Τα φάρμακα μένουν ψηλά, κλειστά και μακριά από τον ήλιο.",
+        "Δεν ανοίγουμε μόνοι μας κουτιά και μπουκαλάκια.",
+        "Τα παλιά φάρμακα πάνε στο φαρμακείο, όχι στα σκουπίδια."
+      ],
+      "note": "Βοήθησε τον μεγάλο να βρει τα ληγμένα — ψάξτε το «EXP» πάνω στο κουτί."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Storing & Disposing of Medicines",
+      "steps": [
+        "Keep medicines somewhere cool, dry and dark, below 25 °C. Not in the bathroom, the kitchen or the car. Only in the fridge if the pack says so.",
+        "Keep them in their box with the leaflet. Write the opening date on syrups, drops and creams, as many expire a few weeks after opening.",
+        "Once a year empty the kit and check expiry dates, colour and smell.",
+        "Don't throw expired medicines in the bin or the toilet. Take them to a pharmacy collection bin.",
+        "Don't take or give someone else's medicines, or antibiotics without a prescription."
+      ],
+      "note": "In-date medicines you no longer need can often be donated to social pharmacies; ask your municipality."
+    },
+    "kid": {
+      "title": "Where Medicines Live",
+      "steps": [
+        "Medicines stay up high, closed and out of the sun.",
+        "We don't open boxes and bottles on our own.",
+        "Old medicines go back to the pharmacy, not in the bin."
+      ],
+      "note": "Help a grown-up find expired ones — look for 'EXP' on the box."
+    }
+  },
+  "src": [
+    "ifrc"
+  ]
+}

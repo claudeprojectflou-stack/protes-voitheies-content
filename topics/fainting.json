@@ -1,0 +1,73 @@
+{
+  "id": "fainting",
+  "el": {
+    "adult": {
+      "title": "Λιποθυμία",
+      "steps": [
+        "Αν κάποιος νιώθει ότι θα λιποθυμήσει, βοήθησέ τον να καθίσει ή να ξαπλώσει εκεί που δεν μπορεί να πέσει.",
+        "Ζήτα του κινήσεις αντίστασης: βαθύ κάθισμα, ή να σταυρώσει και να σφίξει τα πόδια, ή να πιάσει τα χέρια μεταξύ τους και να τα τραβήξει δυνατά.",
+        "Αν δεν μπορεί να τις κάνει, ξάπλωσέ τον και σήκωσε τα πόδια του.",
+        "Χαλάρωσε σφιχτά ρούχα, φρόντισε για καθαρό αέρα και, αν είναι ξύπνιος και καταπίνει, δώσε του λίγο νερό.",
+        "Μόλις συνέλθει, να σηκωθεί σιγά-σιγά.",
+        "Κάλεσε το 112 αν δεν συνέλθει γρήγορα, αν λιποθυμά ξανά, ή αν έχει πόνο στο στήθος ή αίσθημα παλμών."
+      ],
+      "note": "Αν δεν μπορείς να καταλάβεις αν λιποθύμησε ή δεν αντιδρά καθόλου, αντιμετώπισέ το ως επείγον και κάλεσε το 112. Μη δίνεις χαστούκια και μη ρίχνεις νερό ή κολόνια στο πρόσωπο."
+    },
+    "kid": {
+      "title": "Ζαλάδα ή Λιποθυμία",
+      "steps": [
+        "Αν ένας φίλος πει ότι ζαλίζεται ή νιώθει «σαν να θα πέσει», βοήθησέ τον να καθίσει αμέσως.",
+        "Πες αμέσως σε έναν μεγάλο.",
+        "Αν λιποθυμήσει, μην πανικοβληθείς — βοήθησέ τον να ξαπλώσει και φώναξε έναν μεγάλο.",
+        "Δώσε του χώρο και καθαρό αέρα, και μην μαζεύεστε όλοι γύρω του."
+      ],
+      "note": "Οι περισσότερες λιποθυμίες δεν είναι επικίνδυνες και το άτομο συνέρχεται γρήγορα, αλλά πάντα να φωνάζεις έναν μεγάλο να το δει."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Fainting",
+      "steps": [
+        "If someone feels faint, help them sit or lie down where they can't fall.",
+        "Ask them to do counter-pressure movements: squat down, or cross and tense their legs, or grip their hands together and pull hard.",
+        "If they can't, lay them down and raise their legs.",
+        "Loosen tight clothing, make sure there's fresh air and, if they're awake and can swallow, give them some water.",
+        "Once they recover, they should get up slowly.",
+        "Call 112 if they don't come round quickly, faint again, or have chest pain or palpitations."
+      ],
+      "note": "If you can't tell whether someone has fainted or is unresponsive, treat it as an emergency and call 112. Don't slap them or splash water or cologne on their face."
+    },
+    "kid": {
+      "title": "Feeling Faint or Fainting",
+      "steps": [
+        "If a friend says they feel dizzy or 'like they're going to fall', help them sit down right away.",
+        "Tell a grown-up immediately.",
+        "If they do faint, don't panic — help them lie down and tell a grown-up.",
+        "Give them space and fresh air, and don't crowd around them."
+      ],
+      "note": "Most fainting isn't dangerous and people wake up quickly, but always get a grown-up to check."
+    }
+  },
+  "g": "illness",
+  "sc": {
+    "adult": [
+      "sitlean",
+      "counter",
+      "legsup",
+      "drink",
+      "calm",
+      "call"
+    ],
+    "kid": [
+      "sitlean",
+      "tell",
+      "legsup",
+      "calm"
+    ]
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 0
+}

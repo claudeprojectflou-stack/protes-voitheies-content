@@ -1,0 +1,73 @@
+{
+  "id": "heat-exhaustion",
+  "el": {
+    "adult": {
+      "title": "Θερμική Εξάντληση & Θερμοπληξία",
+      "steps": [
+        "Μετέφερέ τον αμέσως σε δροσερό, σκιερό μέρος και βγάλε τα περιττά ρούχα.",
+        "Εξάντληση από ζέστη (ιδρώτας, κούραση, ζάλη, πονοκέφαλος): να ξαπλώσει στη δροσιά και να πίνει νερό ή ορό ενυδάτωσης σε γουλιές.",
+        "Θερμοπληξία (πολύ ζεστό δέρμα, σύγχυση, παράξενη συμπεριφορά, λιποθυμία): κάλεσε αμέσως το 112.",
+        "Ψύξε πρώτα: βύθισε το σώμα μέχρι τον λαιμό σε κρύο νερό (μπανιέρα, θάλασσα, μουσαμάς με νερό) για περίπου 15 λεπτά ή μέχρι να συνέλθει.",
+        "Αν δεν γίνεται βύθιση, βρέχε όλο το σώμα με κρύο νερό συνεχώς, κάνε αέρα και βάλε παγοκύστες στον λαιμό, τις μασχάλες και τη βουβωνική χώρα.",
+        "Μην του δώσεις να πιει αν είναι μπερδεμένος. Αν χάσει τις αισθήσεις του αλλά αναπνέει, πλάγια θέση· αν δεν αναπνέει, ΚΑΡΠΑ."
+      ],
+      "note": "Στη θερμοπληξία ισχύει «πρώτα ψύξη, μετά μεταφορά». Ορός ενυδάτωσης στο σπίτι: μισό κουταλάκι αλάτι και 6 κουταλάκια ζάχαρη σε 1 λίτρο πόσιμο νερό."
+    },
+    "kid": {
+      "title": "Πολλή Ζέστη Έξω",
+      "steps": [
+        "Αν ένας φίλος φαίνεται πολύ κόκκινος, ζαλισμένος, ή πει ότι νιώθει άσχημα από τη ζέστη, πήγαινέ τον στη σκιά.",
+        "Πες αμέσως σε έναν μεγάλο.",
+        "Δώσε του δροσερό νερό να πιει σε μικρές γουλιές, αν είναι ξύπνιος και μπορεί να πιει.",
+        "Κάνε του αέρα απαλά ή ρίξε δροσερό νερό στο δέρμα του."
+      ],
+      "note": "Το να πίνεις νερό και να ξεκουράζεσαι συχνά στη σκιά τις ζεστές μέρες σε βοηθάει να μην νιώθεις έτσι!"
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Heat Exhaustion & Heat Stroke",
+      "steps": [
+        "Move them straight away to a cool, shaded place and remove excess clothing.",
+        "Heat exhaustion (sweating, tiredness, dizziness, headache): lie down somewhere cool and sip water or oral rehydration solution.",
+        "Heat stroke (very hot skin, confusion, strange behaviour, collapse): call 112 immediately.",
+        "Cool first: immerse the body up to the neck in cold water (bath, sea, a tarp filled with water) for about 15 minutes or until they come round.",
+        "If immersion isn't possible, keep soaking the whole body with cold water, fan them and put ice packs on the neck, armpits and groin.",
+        "Don't give drinks if they're confused. If they lose consciousness but are breathing, recovery position; if not breathing, CPR."
+      ],
+      "note": "For heat stroke: cool first, transfer second. Home-made rehydration solution: half a teaspoon of salt and 6 teaspoons of sugar in 1 litre of drinking water."
+    },
+    "kid": {
+      "title": "Too Hot Outside",
+      "steps": [
+        "If a friend looks very red, dizzy, or says they feel sick from the heat, get them into the shade.",
+        "Tell a grown-up right away.",
+        "Give them cool water to sip if they're awake and okay to drink.",
+        "Fan them gently or splash cool water on their skin."
+      ],
+      "note": "Drinking water and resting in the shade often on hot days helps you avoid feeling this way!"
+    }
+  },
+  "g": "env",
+  "sc": {
+    "adult": [
+      "shade",
+      "drink",
+      "call",
+      "immerse",
+      "cool",
+      "recovery"
+    ],
+    "kid": [
+      "shade",
+      "tell",
+      "drink",
+      "cool"
+    ]
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 0
+}

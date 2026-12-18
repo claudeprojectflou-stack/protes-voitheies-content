@@ -1,0 +1,80 @@
+{
+  "id": "emergency-call",
+  "el": {
+    "adult": {
+      "title": "Κλήση Έκτακτης Ανάγκης",
+      "steps": [
+        "Μείνε ήρεμος/η και βεβαιώσου ότι εσύ και οι άλλοι είστε ασφαλείς.",
+        "Κάλεσε το 112 (ευρωπαϊκός αριθμός έκτακτης ανάγκης) ή το 166 (ΕΚΑΒ).",
+        "Πες καθαρά την τοποθεσία, με σημεία αναφοράς αν γίνεται.",
+        "Περίγραψε τι συνέβη και πόσα άτομα έχουν τραυματιστεί.",
+        "Απάντησε στις ερωτήσεις του χειριστή και μην κλείσεις αν δεν σου το πουν.",
+        "Αν γίνεται, στείλε κάποιον να περιμένει και να καθοδηγήσει το ασθενοφόρο."
+      ],
+      "note": "Σε κάθε απειλητική για τη ζωή κατάσταση, κάλεσε πρώτα το 112 — πριν από οτιδήποτε άλλο."
+    },
+    "kid": {
+      "title": "Φώναξε για Βοήθεια",
+      "steps": [
+        "Αν κάποιος χτύπησε πολύ άσχημα, φώναξε αμέσως έναν μεγάλο.",
+        "Αν δεν υπάρχει μεγάλος κοντά, κάλεσε το 112 από ένα τηλέφωνο.",
+        "Πες το όνομά σου και πού βρίσκεσαι, όσο πιο καθαρά μπορείς.",
+        "Πες τι έγινε, π.χ. «ο φίλος μου έπεσε».",
+        "Άκου προσεκτικά και απάντησε στις ερωτήσεις.",
+        "Μείνε στο τηλέφωνο μέχρι να σου πουν ότι μπορείς να κλείσεις."
+      ],
+      "note": "Είναι πάντα εντάξει να ζητάς βοήθεια. Οι μεγάλοι και οι διασώστες θέλουν να τους καλέσεις!"
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Emergency Call",
+      "steps": [
+        "Stay calm and make sure you and others are safe.",
+        "Call 112 (European emergency number) or 166 (ambulance service in Greece).",
+        "State the location clearly, including any landmarks.",
+        "Describe what happened and how many people are hurt.",
+        "Answer the dispatcher's questions and don't hang up until told to.",
+        "Send someone to wait and guide the ambulance in, if possible."
+      ],
+      "note": "Always call emergency services first in a life-threatening situation — before anything else."
+    },
+    "kid": {
+      "title": "Call for Help",
+      "steps": [
+        "If someone is badly hurt, shout for a grown-up right away.",
+        "If no grown-up is near, call 112 on a phone.",
+        "Say your name and where you are, as clearly as you can.",
+        "Tell them what happened, like 'my friend fell down'.",
+        "Listen carefully and answer their questions.",
+        "Stay on the phone until they say it's okay to hang up."
+      ],
+      "note": "It's always okay to ask for help. Grown-ups and emergency workers want you to call!"
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "calm",
+      "call",
+      "pin",
+      "tell",
+      "call",
+      "ambulance"
+    ],
+    "kid": [
+      "tell",
+      "call",
+      "pin",
+      "calm",
+      "call",
+      "ambulance"
+    ]
+  },
+  "src": [
+    "eu112",
+    "ercbls",
+    "ifrc"
+  ],
+  "th": 1
+}

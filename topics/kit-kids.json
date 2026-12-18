@@ -1,0 +1,135 @@
+{
+  "id": "kit-kids",
+  "g": "kit",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "babykit",
+      "pills",
+      "storage",
+      "poison"
+    ],
+    "kid": [
+      "babykit",
+      "tell",
+      "dont"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Φαρμακείο για Μωρά & Παιδιά",
+      "steps": [
+        "Στα παιδιά η δόση εξαρτάται από το βάρος. Ρώτα τον παιδίατρο ποια σκευάσματα να έχεις και πόση δόση, και γράψ' το σε ένα χαρτί μέσα στο φαρμακείο.",
+        "Δώσε το φάρμακο με τη δοσομετρική σύριγγα ή το κουταλάκι της συσκευασίας, όχι με κουτάλι της κουζίνας.",
+        "Φάρμακα ψηλά και κλειδωμένα, να μη βλέπουν τα παιδιά πού τα βάζεις. Ποτέ μην πεις ότι το φάρμακο είναι «καραμέλα».",
+        "Αν ένα παιδί πάρει φάρμακο ή καθαριστικό κατά λάθος, κάλεσε το Κέντρο Δηλητηριάσεων 210 7793777 ή το 112."
+      ],
+      "note": "Ποτέ ασπιρίνη σε παιδιά και εφήβους, εκτός αν το πει ο γιατρός."
+    },
+    "kid": {
+      "title": "Τα Φάρμακα Δεν Είναι Καραμέλες",
+      "steps": [
+        "Τα φάρμακα τα δίνει μόνο ένας μεγάλος.",
+        "Αν βρεις χάπια ή μπουκαλάκια, μην τα αγγίξεις· πες το σε έναν μεγάλο.",
+        "Αν κατάπιες κάτι κατά λάθος, πες το αμέσως, ακόμα κι αν φοβάσαι."
+      ],
+      "note": "Κανείς δεν θα σε μαλώσει που το είπες — έτσι βοηθάς."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Kit for Babies & Children",
+      "steps": [
+        "For children the dose depends on weight. Ask your paediatrician which products to keep and what dose, and write it on a note inside the kit.",
+        "Give medicine with the dosing syringe or spoon from the pack, not a kitchen spoon.",
+        "Keep medicines high up and locked, where children can't see where you put them. Never call medicine 'sweets'.",
+        "If a child swallows medicine or a cleaning product by accident, call the Poison Centre 210 7793777 or 112."
+      ],
+      "note": "Never give aspirin to children or teenagers unless a doctor says so."
+    },
+    "kid": {
+      "title": "Medicines Are Not Sweets",
+      "steps": [
+        "Only a grown-up gives medicine.",
+        "If you find pills or little bottles, don't touch them; tell a grown-up.",
+        "If you swallowed something by mistake, say so straight away, even if you're scared."
+      ],
+      "note": "Nobody will be cross that you told — telling helps."
+    }
+  },
+  "list": {
+    "el": [
+      {
+        "h": "Βασικά",
+        "items": [
+          "Ψηφιακό θερμόμετρο",
+          "Φυσιολογικός ορός σε αμπούλες (μύτη και μάτια)",
+          "Ρινικός αποφρακτήρας",
+          "Παιδικά τσιρότα",
+          "Αποστειρωμένες γάζες",
+          "Ελαστικός επίδεσμος",
+          "Ψυχρά επιθέματα",
+          "Τσιμπιδάκι",
+          "Γάντια μιας χρήσης"
+        ]
+      },
+      {
+        "h": "Φάρμακα (μόνο με οδηγία παιδιάτρου)",
+        "items": [
+          "Παιδικό αντιπυρετικό σε σιρόπι",
+          "Δεύτερο αντιπυρετικό, αν το έχει πει ο παιδίατρος",
+          "Δοσομετρική σύριγγα",
+          "Ορός ενυδάτωσης",
+          "Κρέμα για συγκάματα",
+          "Κρέμα για τσιμπήματα"
+        ]
+      },
+      {
+        "h": "Χαρτιά",
+        "items": [
+          "Βάρος του παιδιού και οι δόσεις που είπε ο παιδίατρος",
+          "Τηλέφωνο παιδιάτρου",
+          "Κέντρο Δηλητηριάσεων 210 7793777"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Basics",
+        "items": [
+          "Digital thermometer",
+          "Saline vials (nose and eyes)",
+          "Nasal aspirator",
+          "Children's plasters",
+          "Sterile gauze pads",
+          "Elastic bandage",
+          "Cold packs",
+          "Tweezers",
+          "Disposable gloves"
+        ]
+      },
+      {
+        "h": "Medicines (only on a paediatrician's advice)",
+        "items": [
+          "Children's fever syrup",
+          "A second fever medicine, if the paediatrician advised it",
+          "Dosing syringe",
+          "Oral rehydration salts",
+          "Nappy-rash cream",
+          "Cream for insect bites"
+        ]
+      },
+      {
+        "h": "Papers",
+        "items": [
+          "Child's weight and the doses the paediatrician gave",
+          "Paediatrician's phone number",
+          "Poison Centre 210 7793777"
+        ]
+      }
+    ]
+  },
+  "src": [
+    "ifrc"
+  ]
+}

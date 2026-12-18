@@ -1,0 +1,72 @@
+{
+  "id": "first-aid-kit",
+  "el": {
+    "adult": {
+      "title": "Πρόληψη Ατυχημάτων στο Σπίτι",
+      "steps": [
+        "Φάρμακα και καθαριστικά ψηλά και κλειδωμένα, πάντα στη συσκευασία τους· ποτέ σε μπουκάλια νερού ή αναψυκτικού.",
+        "Πτώσεις: αντιολισθητικά στο μπάνιο, φωτισμένα σκαλιά, προστασία σε μπαλκόνια και παράθυρα όπου υπάρχουν μικρά παιδιά.",
+        "Εγκαύματα: χερούλια κατσαρόλας προς τα μέσα, ζεστά ροφήματα μακριά από παιδιά, έλεγχος του νερού πριν το μπάνιο.",
+        "Ηλεκτρισμός: καλύμματα στις πρίζες, καμία συσκευή κοντά σε νερό.",
+        "Νερό: ποτέ ένα μικρό παιδί μόνο του στο μπάνιο ή κοντά σε πισίνα, ούτε για ένα λεπτό.",
+        "Δρόμος: ζώνη και παιδικό κάθισμα στο αυτοκίνητο, κράνος σε ποδήλατο και μηχανάκι."
+      ],
+      "note": "Ποτέ μην λες σε ένα παιδί ότι το φάρμακο είναι καραμέλα — μπορεί να το αναζητήσει μόνο του αργότερα. Για τα υλικά του φαρμακείου δες την κατηγορία «Φαρμακείο»."
+    },
+    "kid": {
+      "title": "Να Είσαι Έτοιμος",
+      "steps": [
+        "Μάθε πού είναι το φαρμακείο στο σπίτι και στο σχολείο.",
+        "Μάθε απ' έξω το 112.",
+        "Φάρμακα και καθαριστικά δεν τα αγγίζουμε ποτέ χωρίς μεγάλο.",
+        "Φοράμε κράνος στο ποδήλατο και ζώνη στο αυτοκίνητο."
+      ],
+      "note": "Ένα έτοιμο φαρμακείο και ένα τηλέφωνο που ξέρεις απ' έξω κάνουν τη μεγάλη διαφορά."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Preventing Accidents at Home",
+      "steps": [
+        "Medicines and cleaning products up high and locked, always in their packs; never in water or soft-drink bottles.",
+        "Falls: non-slip mats in the bathroom, well-lit stairs, guards on balconies and windows where there are small children.",
+        "Burns: pan handles turned inwards, hot drinks away from children, check the bath water first.",
+        "Electricity: socket covers, no appliances near water.",
+        "Water: never leave a small child alone in the bath or near a pool, not even for a minute.",
+        "Roads: seatbelts and child seats in the car, helmets on bikes and scooters."
+      ],
+      "note": "Never tell a child that medicine is sweets — they may look for it alone later. For kit supplies see the 'First-aid kit' category."
+    },
+    "kid": {
+      "title": "Be Ready",
+      "steps": [
+        "Find out where the first aid kit is at home and at school.",
+        "Learn 112 by heart.",
+        "We never touch medicines or cleaning products without a grown-up.",
+        "We wear a helmet on a bike and a seat belt in the car."
+      ],
+      "note": "A ready first aid kit and a number you know by heart make a big difference."
+    }
+  },
+  "g": "prep",
+  "sc": {
+    "adult": [
+      "poison",
+      "window",
+      "dont",
+      "power",
+      "rescue",
+      "car"
+    ],
+    "kid": [
+      "kit",
+      "call",
+      "dont",
+      "calm"
+    ]
+  },
+  "th": 0,
+  "src": [
+    "ifrc"
+  ]
+}

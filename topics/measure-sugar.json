@@ -1,0 +1,214 @@
+{
+  "id": "measure-sugar",
+  "g": "measure",
+  "th": 1,
+  "sc": {
+    "adult": [
+      "wash",
+      "prick",
+      "notebook",
+      "sugar",
+      "call"
+    ],
+    "kid": [
+      "wash",
+      "prick",
+      "tell"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Σάκχαρο Αίματος",
+      "steps": [
+        "Πλύνε και στέγνωσε καλά τα χέρια. Υπολείμματα φρούτου ή γλυκού στο δάχτυλο δίνουν ψεύτικα υψηλή τιμή.",
+        "Τρύπησε στο πλάι της άκρης του δαχτύλου, όχι στο κέντρο, και βάλε τη σταγόνα στην ταινία.",
+        "Γράψε την τιμή, την ώρα και αν ήσουν νηστικός ή μετά από φαγητό.",
+        "Κάτω από 70: δώσε 15 γραμμάρια ζάχαρη και ξαναμέτρησε σε 15 λεπτά. Πάνω από 250 σε άτομο με διαβήτη: μέτρησε κετόνες, αν υπάρχει μετρητής, και ακολούθησε το πλάνο του γιατρού.",
+        "Κάλεσε 112 αν δεν είναι πλήρως ξύπνιος, ή αν το σάκχαρο είναι υψηλό μαζί με έμετο, γρήγορη βαθιά ανάσα ή σύγχυση."
+      ],
+      "note": "Οι τιμές είναι σε mg/dl, όπως στους περισσότερους μετρητές στην Ελλάδα. Η διάγνωση διαβήτη γίνεται με εξετάσεις αίματος σε εργαστήριο, όχι με μετρητή σπιτιού."
+    },
+    "kid": {
+      "title": "Το Ζάχαρο στο Αίμα",
+      "steps": [
+        "Πλένουμε τα χέρια πριν τη μέτρηση.",
+        "Ένα μικρό τσίμπημα στο δάχτυλο δίνει μια σταγόνα για τον μετρητή.",
+        "Αν ένας φίλος με διαβήτη τρέμει, ιδρώνει ή μπερδεύεται, πες το αμέσως σε έναν μεγάλο."
+      ],
+      "note": "Το ζάχαρο το μετράει πάντα ο μεγάλος ή το παιδί που έχει μάθει από τον γιατρό του."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Blood Sugar",
+      "steps": [
+        "Wash and dry your hands well. Traces of fruit or sweets on the finger give a falsely high reading.",
+        "Prick the side of the fingertip, not the centre, and put the drop on the strip.",
+        "Write down the value, the time, and whether it was fasting or after a meal.",
+        "Below 70: give 15 grams of sugar and check again in 15 minutes. Above 250 in someone with diabetes: check ketones if there's a meter, and follow the doctor's plan.",
+        "Call 112 if they are not fully awake, or if sugar is high with vomiting, fast deep breathing or confusion."
+      ],
+      "note": "Values are in mg/dL, as on most meters in Greece (divide by 18 for mmol/L). Diabetes is diagnosed with lab blood tests, not a home meter."
+    },
+    "kid": {
+      "title": "Sugar in the Blood",
+      "steps": [
+        "We wash our hands before checking.",
+        "A tiny prick on the finger gives a drop for the meter.",
+        "If a friend with diabetes is shaky, sweaty or confused, tell a grown-up straight away."
+      ],
+      "note": "Sugar is checked by a grown-up, or by a child whose doctor has taught them."
+    }
+  },
+  "ref": {
+    "el": [
+      {
+        "h": "Χωρίς διαβήτη (mg/dl)",
+        "rows": [
+          [
+            "g",
+            "70–99 νηστεία",
+            "Φυσιολογικό"
+          ],
+          [
+            "g",
+            "Κάτω από 140, 2 ώρες μετά το φαγητό",
+            "Φυσιολογικό"
+          ],
+          [
+            "y",
+            "100–125 νηστεία",
+            "Αυξημένο — μίλα με γιατρό (προδιαβήτης: ADA από 100, WHO από 110)"
+          ],
+          [
+            "o",
+            "126 ή πάνω νηστεία, σε δύο εξετάσεις",
+            "Διαβήτης — χρειάζεται γιατρό"
+          ]
+        ]
+      },
+      {
+        "h": "Κίνδυνος — για όλους",
+        "rows": [
+          [
+            "y",
+            "54–69",
+            "Χαμηλό — δώσε ζάχαρη τώρα"
+          ],
+          [
+            "r",
+            "Κάτω από 54",
+            "Πολύ χαμηλό — ζάχαρη και βοήθεια"
+          ],
+          [
+            "r",
+            "Σύγχυση ή λιποθυμία, ό,τι κι αν δείχνει",
+            "112"
+          ],
+          [
+            "o",
+            "Πάνω από 250 σε άτομο με διαβήτη",
+            "Κετόνες και γιατρός· με έμετο ή σύγχυση 112"
+          ]
+        ]
+      },
+      {
+        "h": "Στόχοι για άτομα με διαβήτη (ADA)",
+        "rows": [
+          [
+            "b",
+            "80–130 πριν το φαγητό",
+            "Συνήθης στόχος"
+          ],
+          [
+            "b",
+            "Κάτω από 180, 1–2 ώρες μετά",
+            "Συνήθης στόχος"
+          ],
+          [
+            "b",
+            "Προσωπικοί στόχοι",
+            "Ό,τι ορίσει ο γιατρός"
+          ]
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Without diabetes (mg/dL)",
+        "rows": [
+          [
+            "g",
+            "70–99 fasting",
+            "Normal"
+          ],
+          [
+            "g",
+            "Below 140, 2 hours after a meal",
+            "Normal"
+          ],
+          [
+            "y",
+            "100–125 fasting",
+            "Raised — see a doctor (prediabetes: ADA from 100, WHO from 110)"
+          ],
+          [
+            "o",
+            "126 or higher fasting, on two tests",
+            "Diabetes — needs a doctor"
+          ]
+        ]
+      },
+      {
+        "h": "Danger — for everyone",
+        "rows": [
+          [
+            "y",
+            "54–69",
+            "Low — give sugar now"
+          ],
+          [
+            "r",
+            "Below 54",
+            "Very low — sugar and help"
+          ],
+          [
+            "r",
+            "Confusion or fainting, whatever it reads",
+            "112"
+          ],
+          [
+            "o",
+            "Above 250 in someone with diabetes",
+            "Ketones and a doctor; with vomiting or confusion 112"
+          ]
+        ]
+      },
+      {
+        "h": "Targets for people with diabetes (ADA)",
+        "rows": [
+          [
+            "b",
+            "80–130 before meals",
+            "Usual target"
+          ],
+          [
+            "b",
+            "Below 180, 1–2 hours after",
+            "Usual target"
+          ],
+          [
+            "b",
+            "Personal targets",
+            "As set by the doctor"
+          ]
+        ]
+      }
+    ]
+  },
+  "src": [
+    "who_dm",
+    "ada",
+    "ercfa"
+  ]
+}

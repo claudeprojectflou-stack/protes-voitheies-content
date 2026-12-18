@@ -1,0 +1,73 @@
+{
+  "id": "chest-abdomen",
+  "el": {
+    "adult": {
+      "title": "Τραύμα στο Στήθος ή στην Κοιλιά",
+      "steps": [
+        "Κάλεσε αμέσως το 112.",
+        "Ανοιχτό τραύμα στο στήθος: άφησέ το ακάλυπτο — μην το σφραγίσεις με νάιλον ή ταινία. Αν αιμορραγεί, πίεσε με γάζα μόνο εκεί που τρέχει αίμα.",
+        "Βοήθησέ τον να βρει τη θέση όπου αναπνέει πιο εύκολα, συνήθως μισοκαθιστή.",
+        "Τραύμα στην κοιλιά: ξάπλωσέ τον ανάσκελα με τα γόνατα λυγισμένα.",
+        "Αν βγαίνουν όργανα από την πληγή, μην τα σπρώξεις μέσα. Κάλυψέ τα χαλαρά με καθαρό ύφασμα βρεγμένο με φυσιολογικό ορό ή καθαρό νερό.",
+        "Μη δώσεις τίποτα από το στόμα, σκέπασέ τον και μείνε μαζί του. Αν χάσει τις αισθήσεις του αλλά αναπνέει, βάλ' τον σε πλάγια θέση ασφαλείας."
+      ],
+      "note": "Ποτέ μην αφαιρείς αντικείμενο καρφωμένο στο στήθος ή στην κοιλιά — στερέωσέ το με επιθέματα γύρω του. Η παλιά οδηγία να σφραγίζεται η πληγή του στήθους με νάιλον δεν ισχύει πια."
+    },
+    "kid": {
+      "title": "Πληγή στο Στήθος ή στην Κοιλιά",
+      "steps": [
+        "Αν κάποιος έχει πληγή στο στήθος ή στην κοιλιά, φώναξε αμέσως έναν μεγάλο.",
+        "Αν δεν υπάρχει κανείς κοντά, κάλεσε το 112.",
+        "Μην αγγίζεις την πληγή και μη βγάλεις ό,τι είναι καρφωμένο.",
+        "Μείνε κοντά του και μίλα του ήρεμα."
+      ],
+      "note": "Η δουλειά σου είναι να φέρεις γρήγορα βοήθεια — οι διασώστες ξέρουν τι να κάνουν."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Chest or Abdominal Wound",
+      "steps": [
+        "Call 112 immediately.",
+        "Open chest wound: leave it uncovered — do not seal it with plastic or tape. If it is bleeding, press with gauze only where the blood is coming from.",
+        "Help them find the position in which breathing is easiest, usually half-sitting.",
+        "Abdominal wound: lay them on their back with the knees bent.",
+        "If organs are coming out of the wound, do not push them back in. Cover them loosely with a clean cloth soaked in saline or clean water.",
+        "Give nothing by mouth, keep them covered and stay with them. If they become unresponsive but are breathing, put them in the recovery position."
+      ],
+      "note": "Never remove an object stuck in the chest or belly — pad around it to hold it still. The old advice to seal a chest wound with plastic no longer applies."
+    },
+    "kid": {
+      "title": "A Wound on the Chest or Tummy",
+      "steps": [
+        "If someone has a wound on the chest or tummy, shout for a grown-up straight away.",
+        "If nobody is near, call 112.",
+        "Don't touch the wound and don't pull out anything stuck in it.",
+        "Stay close and talk to them calmly."
+      ],
+      "note": "Your job is to get help fast — the paramedics know what to do."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "call",
+      "pressure",
+      "sitlean",
+      "lie",
+      "film",
+      "warm"
+    ],
+    "kid": [
+      "tell",
+      "call",
+      "dont",
+      "calm"
+    ]
+  },
+  "th": 1,
+  "src": [
+    "ercfa",
+    "ifrc"
+  ]
+}

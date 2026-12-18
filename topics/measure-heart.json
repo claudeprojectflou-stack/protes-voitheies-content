@@ -1,0 +1,264 @@
+{
+  "id": "measure-heart",
+  "g": "measure",
+  "th": 1,
+  "sc": {
+    "adult": [
+      "restsit",
+      "pulse",
+      "bpcuff",
+      "notebook",
+      "call"
+    ],
+    "kid": [
+      "restsit",
+      "pulse",
+      "tell"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Καρδιά: Σφυγμοί & Πίεση",
+      "steps": [
+        "Κάθισε ήσυχα 5 λεπτά πριν μετρήσεις. Χωρίς καφέ, τσιγάρο ή άσκηση τα 30 λεπτά πριν.",
+        "Σφυγμοί: βάλε δύο δάχτυλα στον καρπό, κάτω από τον αντίχειρα. Μέτρησε 30 δευτερόλεπτα και διπλασίασε.",
+        "Πίεση: περιχειρίδα στο γυμνό μπράτσο, στο ύψος της καρδιάς, πλάτη ακουμπισμένη, πόδια όχι σταυρωμένα, χωρίς να μιλάς.",
+        "Κάνε 2 μετρήσεις με ένα λεπτό διαφορά και κράτα τον μέσο όρο. Μία υψηλή μέτρηση δεν σημαίνει υπέρταση· η διάγνωση θέλει μετρήσεις σε διαφορετικές μέρες.",
+        "Κάλεσε 112 αν η πίεση είναι 180/110 ή πάνω μαζί με πόνο στο στήθος, δύσπνοια, δυνατό πονοκέφαλο, θολή όραση ή αδυναμία, ή αν οι σφυγμοί είναι πάνω από 150 ή κάτω από 40 με ζάλη ή λιποθυμία."
+      ],
+      "note": "Οι τιμές είναι γενικές για ενήλικες σε ηρεμία. Αν ο γιατρός σου έχει δώσει δικούς σου στόχους, ισχύουν εκείνοι."
+    },
+    "kid": {
+      "title": "Πώς Χτυπάει η Καρδιά",
+      "steps": [
+        "Κάθισε ήσυχα για λίγο.",
+        "Βάλε δύο δάχτυλα στον καρπό σου και μέτρα τα χτυπήματα, με έναν μεγάλο να κρατάει τον χρόνο.",
+        "Αν η καρδιά χτυπάει πολύ γρήγορα ενώ κάθεσαι, ή νιώθεις ζάλη, πες το σε έναν μεγάλο."
+      ],
+      "note": "Στα παιδιά η καρδιά χτυπάει πιο γρήγορα απ' ό,τι στους μεγάλους. Αυτό είναι φυσιολογικό."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Heart: Pulse & Blood Pressure",
+      "steps": [
+        "Sit quietly for 5 minutes before measuring. No coffee, smoking or exercise in the 30 minutes before.",
+        "Pulse: place two fingers on the wrist, below the thumb. Count for 30 seconds and double it.",
+        "Blood pressure: cuff on the bare upper arm at heart level, back supported, legs uncrossed, no talking.",
+        "Take 2 readings one minute apart and use the average. One high reading doesn't mean high blood pressure; a diagnosis needs readings on different days.",
+        "Call 112 if blood pressure is 180/110 or higher with chest pain, breathlessness, a severe headache, blurred vision or weakness, or if the pulse is over 150 or under 40 with dizziness or fainting."
+      ],
+      "note": "These are general values for adults at rest. If your doctor has given you personal targets, follow those."
+    },
+    "kid": {
+      "title": "How the Heart Beats",
+      "steps": [
+        "Sit quietly for a little while.",
+        "Put two fingers on your wrist and count the beats while a grown-up keeps time.",
+        "If your heart beats very fast while you're sitting, or you feel dizzy, tell a grown-up."
+      ],
+      "note": "Children's hearts beat faster than grown-ups'. That's normal."
+    }
+  },
+  "ref": {
+    "el": [
+      {
+        "h": "Σφυγμοί σε ηρεμία — ενήλικες",
+        "rows": [
+          [
+            "g",
+            "60–100 / λεπτό",
+            "Φυσιολογικοί"
+          ],
+          [
+            "g",
+            "50–59",
+            "Συχνά φυσιολογικό σε γυμνασμένους"
+          ],
+          [
+            "o",
+            "Κάτω από 50 με κούραση ή ζάλη",
+            "Μίλα με γιατρό"
+          ],
+          [
+            "o",
+            "Πάνω από 100 σε ηρεμία",
+            "Μίλα με γιατρό"
+          ],
+          [
+            "r",
+            "Κάτω από 40 ή πάνω από 150 με συμπτώματα",
+            "112"
+          ]
+        ]
+      },
+      {
+        "h": "Πίεση — ενήλικες (ESC 2024)",
+        "rows": [
+          [
+            "g",
+            "Κάτω από 120/70",
+            "Μη αυξημένη"
+          ],
+          [
+            "y",
+            "120–139 / 70–89",
+            "Αυξημένη — συζήτησέ το με τον γιατρό"
+          ],
+          [
+            "o",
+            "140/90 ή πάνω",
+            "Υπέρταση — χρειάζεται γιατρό"
+          ],
+          [
+            "r",
+            "180/110 ή πάνω με συμπτώματα",
+            "112"
+          ],
+          [
+            "y",
+            "Κάτω από 90/60 με ζάλη ή λιποθυμία",
+            "Χαμηλή πίεση — ξάπλωσε, μίλα με γιατρό"
+          ]
+        ]
+      },
+      {
+        "h": "Σφυγμοί σε ηρεμία — παιδιά",
+        "rows": [
+          [
+            "b",
+            "Νεογέννητο (0–1 μηνός)",
+            "100–160"
+          ],
+          [
+            "b",
+            "Βρέφος (1–12 μηνών)",
+            "80–140"
+          ],
+          [
+            "b",
+            "1–3 ετών",
+            "80–130"
+          ],
+          [
+            "b",
+            "3–5 ετών",
+            "80–110"
+          ],
+          [
+            "b",
+            "6–12 ετών",
+            "70–100"
+          ],
+          [
+            "b",
+            "Έφηβοι",
+            "60–100"
+          ]
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Resting pulse — adults",
+        "rows": [
+          [
+            "g",
+            "60–100 / min",
+            "Normal"
+          ],
+          [
+            "g",
+            "50–59",
+            "Often normal in fit people"
+          ],
+          [
+            "o",
+            "Under 50 with tiredness or dizziness",
+            "See a doctor"
+          ],
+          [
+            "o",
+            "Over 100 at rest",
+            "See a doctor"
+          ],
+          [
+            "r",
+            "Under 40 or over 150 with symptoms",
+            "112"
+          ]
+        ]
+      },
+      {
+        "h": "Blood pressure — adults (ESC 2024)",
+        "rows": [
+          [
+            "g",
+            "Below 120/70",
+            "Not elevated"
+          ],
+          [
+            "y",
+            "120–139 / 70–89",
+            "Elevated — discuss with your doctor"
+          ],
+          [
+            "o",
+            "140/90 or higher",
+            "Hypertension — see a doctor"
+          ],
+          [
+            "r",
+            "180/110 or higher with symptoms",
+            "112"
+          ],
+          [
+            "y",
+            "Below 90/60 with dizziness or fainting",
+            "Low — lie down, see a doctor"
+          ]
+        ]
+      },
+      {
+        "h": "Resting pulse — children",
+        "rows": [
+          [
+            "b",
+            "Newborn (0–1 month)",
+            "100–160"
+          ],
+          [
+            "b",
+            "Infant (1–12 months)",
+            "80–140"
+          ],
+          [
+            "b",
+            "1–3 years",
+            "80–130"
+          ],
+          [
+            "b",
+            "3–5 years",
+            "80–110"
+          ],
+          [
+            "b",
+            "6–12 years",
+            "70–100"
+          ],
+          [
+            "b",
+            "Teenagers",
+            "60–100"
+          ]
+        ]
+      }
+    ]
+  },
+  "src": [
+    "esc",
+    "who_ht",
+    "pals"
+  ]
+}

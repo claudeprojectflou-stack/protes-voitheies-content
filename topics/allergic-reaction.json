@@ -1,0 +1,73 @@
+{
+  "id": "allergic-reaction",
+  "el": {
+    "adult": {
+      "title": "Σοβαρή Αλλεργική Αντίδραση",
+      "steps": [
+        "Κάλεσε αμέσως το 112 αν δεις πρήξιμο προσώπου/λαιμού, δυσκολία στην αναπνοή, εκτεταμένη κνίδωση, ή ζάλη.",
+        "Αν το άτομο έχει συνταγογραφημένη αυτοέγχυση επινεφρίνης, βοήθησέ το να τη χρησιμοποιήσει αμέσως.",
+        "Βάλε το άτομο να ξαπλώσει με τα πόδια ανυψωμένα, εκτός αν δυσκολεύεται να αναπνεύσει — τότε άφησέ το να καθίσει.",
+        "Χαλάρωσε σφιχτά ρούχα και κράτα το ήρεμο και ζεστό.",
+        "Αν τα συμπτώματα δεν βελτιωθούν σε 5 λεπτά, δώσε δεύτερη δόση επινεφρίνης με καινούργια συσκευή, αν υπάρχει, στον άλλο μηρό.",
+        "Μείνε με το άτομο μέχρι να φτάσουν οι διασώστες, ακόμα κι αν τα συμπτώματα φαίνονται να βελτιώνονται."
+      ],
+      "note": "Η αναφυλαξία μπορεί να επανέλθει αφού φανεί να βελτιώνεται — πήγαινε πάντα στο νοσοκομείο, ακόμα και μετά τη χρήση αυτοέγχυσης. Δες και «Αυτοέγχυση επινεφρίνης» για το πώς γίνεται."
+    },
+    "kid": {
+      "title": "Μεγάλη Αλλεργική Αντίδραση",
+      "steps": [
+        "Αν το πρόσωπο ή τα χείλη ενός φίλου πρηστούν, ή πει ότι δεν μπορεί να αναπνεύσει καλά, αυτό είναι πολύ σοβαρό.",
+        "Βρες αμέσως έναν μεγάλο ή κάλεσε το 112.",
+        "Αν έχει ειδικό στυλό αλλεργίας και κάποιος μεγάλος το χρησιμοποιεί, βοήθησε μένοντας ήρεμος/η δίπλα του.",
+        "Βοήθησε τον φίλο σου να καθίσει ή να ξαπλώσει άνετα."
+      ],
+      "note": "Μερικά παιδιά έχουν ένα ειδικό στυλό αλλεργίας για τσιμπήματα ή τροφές — ρώτα τον φίλο σου αν έχει."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Severe Allergic Reaction",
+      "steps": [
+        "Call 112 immediately if you see swelling of the face/throat, difficulty breathing, widespread hives, or dizziness.",
+        "If the person has a prescribed epinephrine auto-injector, help them use it right away.",
+        "Have the person lie flat with legs raised, unless they're struggling to breathe — then let them sit up.",
+        "Loosen tight clothing and keep them calm and warm.",
+        "If symptoms haven't improved after 5 minutes, give a second dose of adrenaline with a new device, if available, in the other thigh.",
+        "Stay with the person until emergency responders arrive, even if symptoms seem to improve."
+      ],
+      "note": "Anaphylaxis can come back after seeming to improve — always go to the hospital, even after using an auto-injector. See also 'Using an Adrenaline Pen'."
+    },
+    "kid": {
+      "title": "Big Allergic Reaction",
+      "steps": [
+        "If a friend's face or lips swell up, or they say they can't breathe well, this is a big emergency.",
+        "Get a grown-up immediately or call 112.",
+        "If they have a special allergy pen and a grown-up is using it, help by staying calm next to them.",
+        "Help your friend sit or lie down comfortably."
+      ],
+      "note": "Some kids carry a special allergy pen for bee stings or foods — ask your friend if they have one."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "call",
+      "epipen",
+      "legsup",
+      "calm",
+      "timer:5'",
+      "ambulance"
+    ],
+    "kid": [
+      "tell",
+      "call",
+      "epipen",
+      "lie"
+    ]
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 1
+}

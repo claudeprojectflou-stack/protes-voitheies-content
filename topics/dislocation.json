@@ -1,0 +1,69 @@
+{
+  "id": "dislocation",
+  "el": {
+    "adult": {
+      "title": "Εξάρθρωση",
+      "steps": [
+        "Σημάδια: έντονος πόνος, παραμόρφωση της άρθρωσης, πρήξιμο και αδυναμία κίνησης.",
+        "Μην προσπαθήσεις να βάλεις την άρθρωση στη θέση της — αυτό το κάνει μόνο γιατρός.",
+        "Κράτα την άρθρωση και όλο το μέλος ακίνητα, όπως τα βρήκες. Βάλε κρύο επίθεμα τυλιγμένο σε ύφασμα για 10–20 λεπτά.",
+        "Χέρι ή ώμος: στήριξέ το με τριγωνικό επίδεσμο από τον λαιμό και δέσε το απαλά πάνω στο σώμα. Πόδι: στήριξέ το με μαξιλάρια ή πρόχειρο νάρθηκα, αφήνοντας τα δάχτυλα ακάλυπτα.",
+        "Κάλεσε το 166 ή πήγαινε αμέσως στο νοσοκομείο για ανάταξη."
+      ],
+      "note": "Έλεγχε τα δάχτυλα μετά την ακινητοποίηση: αν μουδιάσουν, κρυώσουν ή μελανιάσουν, ο επίδεσμος είναι σφιχτός — χαλάρωσέ τον."
+    },
+    "kid": {
+      "title": "«Βγήκε» μια Άρθρωση",
+      "steps": [
+        "Αν ένας ώμος, αγκώνας ή δάχτυλο φαίνεται στραβό και πονάει πολύ, μην το κουνάς.",
+        "Πες το αμέσως σε έναν μεγάλο.",
+        "Κράτα το χέρι ή το πόδι ακίνητο, στη θέση που πονάει λιγότερο.",
+        "Κάτι κρύο τυλιγμένο σε πανί βοηθάει στον πόνο."
+      ],
+      "note": "Μόνο ο γιατρός βάζει μια άρθρωση στη θέση της."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Dislocation",
+      "steps": [
+        "Signs: severe pain, a deformed joint, swelling and inability to move it.",
+        "Do not try to put the joint back in place — only a doctor should do that.",
+        "Keep the joint and the whole limb still, as you found them. Apply a cold pack wrapped in cloth for 10–20 minutes.",
+        "Arm or shoulder: support it in a triangular sling from the neck and tie it gently to the body. Leg: support it with pillows or a makeshift splint, leaving the toes uncovered.",
+        "Call 166 or go straight to hospital to have it put back."
+      ],
+      "note": "Check the fingers or toes after immobilising: if they go numb, cold or blue, the bandage is too tight — loosen it."
+    },
+    "kid": {
+      "title": "A Joint 'Popped Out'",
+      "steps": [
+        "If a shoulder, elbow or finger looks crooked and hurts a lot, don't move it.",
+        "Tell a grown-up straight away.",
+        "Keep the arm or leg still, in the position that hurts least.",
+        "Something cold wrapped in a cloth helps the pain."
+      ],
+      "note": "Only a doctor puts a joint back in place."
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "watch",
+      "dont",
+      "ice",
+      "sling",
+      "doctor"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "sling",
+      "ice"
+    ]
+  },
+  "th": 3,
+  "src": [
+    "ifrc"
+  ]
+}

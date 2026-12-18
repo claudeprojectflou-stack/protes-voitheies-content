@@ -1,0 +1,73 @@
+{
+  "id": "stroke",
+  "g": "life",
+  "sc": {
+    "adult": [
+      "stroke",
+      "call",
+      "timer",
+      "lie",
+      "dont",
+      "recovery"
+    ],
+    "kid": [
+      "stroke",
+      "tell",
+      "call",
+      "calm"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Εγκεφαλικό Επεισόδιο",
+      "steps": [
+        "Κάνε το τεστ BE-FAST: Ισορροπία — ξαφνική αστάθεια; Μάτια — ξαφνική θολή ή χαμένη όραση; Πρόσωπο — πέφτει η μία πλευρά όταν χαμογελά; Χέρια — μπορεί να σηκώσει και τα δύο; Ομιλία — είναι μπερδεμένη;",
+        "Αν δεις έστω ένα από αυτά, κάλεσε αμέσως το 112 ή το 166. Ο χρόνος μετράει.",
+        "Σημείωσε την ώρα που άρχισαν τα συμπτώματα — θα τη ζητήσουν οι γιατροί.",
+        "Ξάπλωσέ τον αναπαυτικά με το κεφάλι και τους ώμους ελαφρά ανασηκωμένα και μείνε μαζί του.",
+        "Μην του δώσεις τίποτα να φάει ή να πιει.",
+        "Αν χάσει τις αισθήσεις του αλλά αναπνέει, βάλ' τον σε πλάγια θέση ασφαλείας. Αν δεν αναπνέει, ξεκίνα ΚΑΡΠΑ."
+      ],
+      "note": "Άλλα σημάδια: ξαφνικό μούδιασμα ή αδυναμία στη μία πλευρά ή πολύ δυνατός πονοκέφαλος. Ακόμα κι αν τα σημάδια περάσουν, χρειάζεται νοσοκομείο."
+    },
+    "kid": {
+      "title": "Εγκεφαλικό",
+      "steps": [
+        "Αν το πρόσωπο ενός μεγάλου «κρεμάει» από τη μία μεριά ή μιλάει παράξενα, κάτι δεν πάει καλά.",
+        "Φώναξε αμέσως έναν άλλο μεγάλο.",
+        "Αν είσαι μόνος/η, κάλεσε το 112 και πες τι βλέπεις.",
+        "Μείνε κοντά του μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Όσο πιο γρήγορα έρθει βοήθεια, τόσο καλύτερα. Μην περιμένεις να «του περάσει»."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Stroke",
+      "steps": [
+        "Do the BE-FAST test: Balance — sudden unsteadiness? Eyes — sudden blurred or lost vision? Face — does one side droop when they smile? Arms — can they raise both? Speech — is it slurred or confused?",
+        "If you see even one of these, call 112 or 166 at once. Time matters.",
+        "Note the time the symptoms started — the doctors will ask.",
+        "Lay them down comfortably with head and shoulders slightly raised, and stay with them.",
+        "Give them nothing to eat or drink.",
+        "If they become unresponsive but are breathing, put them in the recovery position. If not breathing, start CPR."
+      ],
+      "note": "Other signs: sudden numbness or weakness on one side, or a very severe headache. Even if the signs pass, they need hospital."
+    },
+    "kid": {
+      "title": "Stroke",
+      "steps": [
+        "If a grown-up's face droops on one side or they talk strangely, something is wrong.",
+        "Shout for another grown-up right away.",
+        "If you are alone, call 112 and say what you see.",
+        "Stay close until help arrives."
+      ],
+      "note": "The faster help comes, the better. Don't wait for it to 'go away'."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 0
+}

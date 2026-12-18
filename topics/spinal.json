@@ -1,0 +1,73 @@
+{
+  "id": "spinal",
+  "el": {
+    "adult": {
+      "title": "Σπονδυλική Στήλη, Λεκάνη & Κράνος",
+      "steps": [
+        "Υποψιάσου κάκωση μετά από πτώση από ύψος, τροχαίο, βουτιά σε ρηχά νερά, ή αν πονάει ο αυχένας ή η πλάτη και μουδιάζουν ή δεν κινούνται τα άκρα.",
+        "Κάλεσε το 112 ή το 166. Μην τον μετακινήσεις, εκτός αν κινδυνεύει άμεσα, π.χ. από φωτιά ή διερχόμενα αυτοκίνητα.",
+        "Πες του να μην κουνηθεί. Αν δεν αντιδρά, στήριξε απαλά το κεφάλι με τις παλάμες, στη θέση που το βρήκες, χωρίς να το τραβάς.",
+        "Μη βγάλεις το κράνος σε μοτοσικλετιστή που αναπνέει. Βγάλ' το μόνο αν χρειάζεται ΚΑΡΠΑ ή δεν μπορεί να αναπνεύσει, ιδανικά με δύο άτομα, κρατώντας κεφάλι και αυχένα σε ευθεία.",
+        "Λεκάνη: αν πονάει ο γοφός ή η βουβωνική χώρα και δεν μπορεί να σταθεί, μην τον αφήσεις να περπατήσει και μην κουνάς τα πόδια· βάλε κάτι μαλακό ανάμεσα στα γόνατα.",
+        "Σκέπασέ τον για να μην κρυώσει. Αν κάνει εμετό, γύρισέ τον στο πλάι μαζί με άλλους, κρατώντας κεφάλι και κορμό σε ευθεία. Αν δεν αναπνέει, κάνε ΚΑΡΠΑ."
+      ],
+      "note": "Βουτιά σε ρηχά νερά: κράτα το άτομο να επιπλέει ανάσκελα, με κεφάλι και ώμους σε ευθεία, μέχρι να έρθει βοήθεια. Λάθος μετακίνηση μπορεί να προκαλέσει μόνιμη παράλυση."
+    },
+    "kid": {
+      "title": "Χτύπημα στον Λαιμό ή στην Πλάτη",
+      "steps": [
+        "Αν κάποιος έπεσε από ψηλά και πονάει στον λαιμό ή στην πλάτη, πες του να μην κουνηθεί.",
+        "Φώναξε αμέσως έναν μεγάλο ή κάλεσε το 112.",
+        "Μην προσπαθήσεις να τον σηκώσεις ή να του βγάλεις το κράνος.",
+        "Μείνε κοντά του και μίλα του ήρεμα μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Σε πτώση από ποδήλατο ή πατίνι, το κράνος μένει στο κεφάλι μέχρι να έρθουν οι διασώστες."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Spine, Pelvis & Helmet Removal",
+      "steps": [
+        "Suspect an injury after a fall from height, a crash, a dive into shallow water, or if the neck or back hurts and the limbs feel numb or won't move.",
+        "Call 112 or 166. Do not move them unless they are in immediate danger, such as fire or passing traffic.",
+        "Ask them to stay still. If they are unresponsive, gently support the head with your palms in the position you found it, without pulling.",
+        "Do not remove a motorcyclist's helmet if they are breathing. Remove it only if CPR is needed or they cannot breathe, ideally with two people, keeping the head and neck in line.",
+        "Pelvis: if the hip or groin hurts and they cannot stand, don't let them walk and don't move the legs; place something soft between the knees.",
+        "Cover them to keep them warm. If they vomit, roll them onto their side together with others, keeping head and body in line. If they are not breathing, do CPR."
+      ],
+      "note": "Diving into shallow water: keep the person floating on their back with head and shoulders in line until help arrives. Moving them the wrong way can cause permanent paralysis."
+    },
+    "kid": {
+      "title": "Hurt Neck or Back",
+      "steps": [
+        "If someone fell from high up and their neck or back hurts, tell them not to move.",
+        "Get a grown-up straight away or call 112.",
+        "Don't try to lift them or take off their helmet.",
+        "Stay close and talk to them calmly until help comes."
+      ],
+      "note": "After a fall from a bike or scooter, the helmet stays on until the paramedics arrive."
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "watch",
+      "call",
+      "headhold",
+      "dont",
+      "splint",
+      "warm"
+    ],
+    "kid": [
+      "headhold",
+      "call",
+      "dont",
+      "calm"
+    ]
+  },
+  "th": 2,
+  "src": [
+    "ercfa",
+    "ifrc"
+  ]
+}

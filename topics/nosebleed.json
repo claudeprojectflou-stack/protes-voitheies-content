@@ -1,0 +1,75 @@
+{
+  "id": "nosebleed",
+  "el": {
+    "adult": {
+      "title": "Αιμορραγία Μύτης",
+      "steps": [
+        "Κάθισε όρθιος/α και γείρε ελαφρά μπροστά — ποτέ μην γέρνεις το κεφάλι πίσω.",
+        "Πίεσε σφιχτά το μαλακό μέρος της μύτης, κάτω από το κόκαλο.",
+        "Κράτα την πίεση για 10–15 ολόκληρα λεπτά χωρίς να κοιτάς, αναπνέοντας από το στόμα.",
+        "Φτύσε το αίμα που φτάνει στο στόμα αντί να το καταπίνεις.",
+        "Απόφυγε να σκαλίζεις, να φυσάς τη μύτη ή να σκύβεις για αρκετές ώρες μετά.",
+        "Ζήτα ιατρική βοήθεια αν η αιμορραγία δεν σταματήσει σε 15 λεπτά, αν ζαλίζεται, ή αν έγινε μετά από χτύπημα στο πρόσωπο ή στο κεφάλι."
+      ],
+      "note": "Το να γέρνεις μπροστά εμποδίζει το αίμα να κατέβει στο λαιμό, κάτι που μπορεί να προκαλέσει ναυτία."
+    },
+    "kid": {
+      "title": "Αιμορραγία Μύτης",
+      "steps": [
+        "Κάθισε και γείρε λίγο μπροστά — όχι πίσω.",
+        "Πίεσε απαλά αλλά σταθερά το μαλακό μέρος της μύτης σου.",
+        "Ανάπνεε από το στόμα και μέτρα αργά μέχρι το 100 ενώ κρατάς την πίεση.",
+        "Πες σε έναν μεγάλο τι έγινε.",
+        "Μην σκαλίζεις ή φυσάς τη μύτη σου για λίγη ώρα μετά."
+      ],
+      "note": "Φαίνεται τρομακτικό, αλλά οι περισσότερες αιμορραγίες μύτης σταματούν μόνες τους σε λίγα λεπτά."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Nosebleed",
+      "steps": [
+        "Sit up straight and lean slightly forward — never tilt the head back.",
+        "Pinch the soft part of the nose firmly, below the bony bridge.",
+        "Hold the pressure for a full 10–15 minutes without checking, breathing through the mouth.",
+        "Spit out any blood that reaches the mouth instead of swallowing it.",
+        "Avoid picking, blowing the nose, or bending over for several hours afterward.",
+        "Get medical help if bleeding hasn't stopped after 15 minutes, if they feel lightheaded, or if it followed a blow to the face or head."
+      ],
+      "note": "Leaning forward keeps blood from running down the throat, which can cause nausea."
+    },
+    "kid": {
+      "title": "Nosebleed",
+      "steps": [
+        "Sit down and lean forward a little bit — not backward.",
+        "Pinch the soft part of your nose gently but firmly.",
+        "Breathe through your mouth and count slowly to 100 while you hold it.",
+        "Tell a grown-up what happened.",
+        "Don't pick or blow your nose for a while after."
+      ],
+      "note": "It looks scary, but most nosebleeds stop on their own in a few minutes."
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "sitlean",
+      "nose",
+      "timer:10–15'",
+      "sitlean",
+      "dont",
+      "doctor"
+    ],
+    "kid": [
+      "sitlean",
+      "nose",
+      "timer:1 … 100",
+      "tell",
+      "dont"
+    ]
+  },
+  "src": [
+    "ifrc"
+  ],
+  "th": 1
+}

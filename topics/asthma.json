@@ -1,0 +1,70 @@
+{
+  "id": "asthma",
+  "g": "illness",
+  "sc": {
+    "adult": [
+      "sitlean",
+      "inhaler",
+      "calm",
+      "call",
+      "cpr"
+    ],
+    "kid": [
+      "sitlean",
+      "inhaler",
+      "tell",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Δύσπνοια – Κρίση Άσθματος",
+      "steps": [
+        "Βάλε τον να καθίσει όρθιος, ελαφρά σκυμμένος μπροστά, και χαλάρωσε τα σφιχτά ρούχα. Μην τον ξαπλώσεις.",
+        "Βοήθησέ τον να χρησιμοποιήσει το δικό του εισπνεόμενο ανακουφιστικό φάρμακο, με αεροθάλαμο (spacer) αν υπάρχει.",
+        "Μείνε ήρεμος και ενθάρρυνέ τον να αναπνέει αργά και σταθερά.",
+        "Κάλεσε το 112 αν δεν βελτιωθεί σε λίγα λεπτά, αν δεν μπορεί να μιλήσει, αν μελανιάζουν τα χείλη ή αν δεν έχει το φάρμακό του.",
+        "Αν καταρρεύσει και δεν αναπνέει, ξεκίνα ΚΑΡΠΑ."
+      ],
+      "note": "Κρίση πανικού: πήγαινέ τον σε ήσυχο μέρος, μίλα του ήρεμα και βοήθησέ τον να αναπνέει αργά. Παιδί με «γαβγιστό» βήχα και δύσπνοια: υγρός αέρας και γιατρός."
+    },
+    "kid": {
+      "title": "Δυσκολία στην Αναπνοή",
+      "steps": [
+        "Αν δυσκολεύεσαι να αναπνεύσεις, κάτσε όρθιος και σκύψε λίγο μπροστά.",
+        "Αν έχεις το εισπνεόμενό σου, πάρ' το όπως σου έχουν δείξει.",
+        "Πες το αμέσως σε έναν μεγάλο.",
+        "Αν δεν περνάει, ο μεγάλος θα καλέσει το 112."
+      ],
+      "note": "Αναπνέουμε αργά: μέσα από τη μύτη, έξω από το στόμα."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Breathing Difficulty – Asthma Attack",
+      "steps": [
+        "Sit them upright, leaning slightly forward, and loosen tight clothing. Do not lay them down.",
+        "Help them use their own reliever inhaler, with a spacer if there is one.",
+        "Stay calm and encourage slow, steady breathing.",
+        "Call 112 if there is no improvement within a few minutes, they cannot speak, their lips turn blue, or they have no inhaler.",
+        "If they collapse and stop breathing, start CPR."
+      ],
+      "note": "Panic attack: move them somewhere quiet, speak calmly and help them breathe slowly. A child with a barking cough and laboured breathing: moist air and a doctor."
+    },
+    "kid": {
+      "title": "Hard to Breathe",
+      "steps": [
+        "If it's hard to breathe, sit up straight and lean forward a little.",
+        "If you have your inhaler, use it the way you've been shown.",
+        "Tell a grown-up straight away.",
+        "If it doesn't get better, the grown-up will call 112."
+      ],
+      "note": "We breathe slowly: in through the nose, out through the mouth."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 1
+}

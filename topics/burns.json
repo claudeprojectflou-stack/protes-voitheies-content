@@ -1,0 +1,76 @@
+{
+  "id": "burns",
+  "el": {
+    "adult": {
+      "title": "Εγκαύματα",
+      "steps": [
+        "Απομακρύνσου από την πηγή θερμότητας και αφαίρεσε κοσμήματα ή σφιχτά ρούχα κοντά στο έγκαυμα.",
+        "Δρόσισε το έγκαυμα με δροσερό (όχι παγωμένο) τρεχούμενο νερό για τουλάχιστον 10 λεπτά, ιδανικά 20.",
+        "Μην βάζεις πάγο, βούτυρο ή οδοντόκρεμα — μπορεί να βλάψουν περισσότερο το δέρμα.",
+        "Κάλυψε χαλαρά με διαφανή μεμβράνη κουζίνας, επίθεμα υδρογέλης ή καθαρή, μη κολλητική γάζα.",
+        "Μην σπάζεις τυχόν φουσκάλες.",
+        "Ζήτα ιατρική βοήθεια για μεγάλα, βαθιά εγκαύματα, ή εγκαύματα στο πρόσωπο, τα χέρια ή τα γεννητικά όργανα."
+      ],
+      "note": "Χημικό έγκαυμα: βγάλε τα βρεγμένα ρούχα και ξέπλυνε με άφθονο νερό για τουλάχιστον 20 λεπτά. Κάλεσε το 112 για ηλεκτρικά, χημικά ή εκτεταμένα εγκαύματα και για εγκαύματα στο πρόσωπο ή με καπνό στην αναπνοή. Αν το ρούχο έχει κολλήσει στο δέρμα, μην το τραβήξεις — κόψε γύρω του. Μην αφήνεις δύο καμένες επιφάνειες να ακουμπάνε μεταξύ τους."
+    },
+    "kid": {
+      "title": "Εγκαύματα",
+      "steps": [
+        "Απομακρύνσου αμέσως από ό,τι είναι καυτό.",
+        "Πες αμέσως σε έναν μεγάλο.",
+        "Τρέξε δροσερό νερό πάνω στο έγκαυμα για λίγη ώρα — βοηθάει πολύ!",
+        "Μην βάζεις πάγο, βούτυρο ή οτιδήποτε άλλο — μόνο δροσερό νερό.",
+        "Άφησε έναν μεγάλο να το καλύψει απαλά με καθαρό ύφασμα."
+      ],
+      "note": "Τα καυτά πράγματα όπως κουζίνες, φούρνοι και κεριά χρειάζονται βοήθεια μεγάλου — μην τα αγγίζεις μόνος/η σου."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Burns",
+      "steps": [
+        "Move away from the heat source and remove jewelry or tight clothing near the burn.",
+        "Cool the burn under cool (not icy) running water for at least 10 minutes, ideally 20.",
+        "Do not apply ice, butter, or toothpaste — these can damage the skin further.",
+        "Cover loosely with cling film, a hydrogel dressing, or a clean non-stick dressing.",
+        "Do not pop any blisters that form.",
+        "Seek medical care for large, deep burns, or burns on the face, hands, or genitals."
+      ],
+      "note": "Chemical burn: remove soaked clothing and rinse with plenty of water for at least 20 minutes. Call 112 for electrical, chemical or large burns, and for burns to the face or with smoke inhalation. If clothing is stuck to the skin, don't pull it off — cut around it. Don't let two burned skin surfaces touch each other."
+    },
+    "kid": {
+      "title": "Burns",
+      "steps": [
+        "Move away from whatever is hot right away.",
+        "Tell a grown-up immediately.",
+        "Run cool water over the burn for a while — it helps a lot!",
+        "Don't put ice, butter, or anything else on it — just cool water.",
+        "Let a grown-up cover it gently with a clean cloth."
+      ],
+      "note": "Hot things like stoves, ovens, and candles need a grown-up's help — never touch them alone."
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "away",
+      "coolwater",
+      "noice",
+      "film",
+      "dont",
+      "doctor"
+    ],
+    "kid": [
+      "away",
+      "tell",
+      "coolwater",
+      "noice",
+      "film"
+    ]
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 1
+}

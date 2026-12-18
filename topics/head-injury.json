@@ -1,0 +1,73 @@
+{
+  "id": "head-injury",
+  "el": {
+    "adult": {
+      "title": "Χτύπημα στο Κεφάλι",
+      "steps": [
+        "Βάλε κρύα κομπρέσα τυλιγμένη σε ύφασμα στο σημείο για 15–20 λεπτά.",
+        "Κράτα το άτομο ήρεμο και παρακολούθησέ το στενά για τις επόμενες 24 ώρες.",
+        "Κάλεσε αμέσως το 112 αν υπάρξει: απώλεια αισθήσεων, επαναλαμβανόμενοι εμετοί, σύγχυση, ανισομεγεθείς κόρες, σπασμοί, ή επιδεινούμενος πονοκέφαλος.",
+        "Για τον πόνο μπορεί να πάρει παρακεταμόλη. Πονοκέφαλος που επιμένει πάνω από 2 ώρες παρά το παυσίπονο θέλει γιατρό.",
+        "Αν υπάρχει πιθανότητα τραυματισμού αυχένα ή σπονδυλικής στήλης, μην μετακινείς το άτομο — περίμενε τους διασώστες.",
+        "Με σημάδια διάσεισης (πονοκέφαλος, ζάλη, ναυτία, σύγχυση, υπνηλία) σταματά κάθε άθληση ή δραστηριότητα και τον εξετάζει γιατρός. Μην τον αφήνεις μόνο τις πρώτες 24 ώρες."
+      ],
+      "note": "Ακόμα κι ένα φαινομενικά μικρό χτύπημα αξίζει στενή παρακολούθηση — κάποια σοβαρά συμπτώματα εμφανίζονται ώρες αργότερα. Κάλεσε επίσης το 112 αν τρέχει διαυγές υγρό ή αίμα από τη μύτη ή τα αυτιά, ή αν εμφανιστούν μελανιές γύρω από τα μάτια ή πίσω από τα αυτιά."
+    },
+    "kid": {
+      "title": "Χτύπημα στο Κεφάλι",
+      "steps": [
+        "Πες αμέσως σε έναν μεγάλο, ακόμα κι αν δεν φαίνεται πολύ άσχημο.",
+        "Κάτσε ήρεμα και κράτα κρύα κομπρέσα τυλιγμένη σε ύφασμα πάνω στο σημείο.",
+        "Πες αμέσως σε έναν μεγάλο αν νιώσεις πολύ υπνηλία, αναγούλα, ζαλάδα, ή βλέπεις διπλά.",
+        "Ξεκουράσου ήσυχα για λίγη ώρα."
+      ],
+      "note": "Κάθε χτύπημα στο κεφάλι πρέπει πάντα να το ελέγχει ένας μεγάλος, για σιγουριά."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Head Injury",
+      "steps": [
+        "Apply a cold pack wrapped in cloth to the bump for 15–20 minutes.",
+        "Keep the person still and watch closely for the next 24 hours.",
+        "Call 112 immediately for: loss of consciousness, repeated vomiting, confusion, unequal pupils, seizures, or a worsening headache.",
+        "For pain they can take paracetamol. A headache that lasts more than 2 hours despite a painkiller needs a doctor.",
+        "If a neck or spine injury is possible, do not move the person — wait for emergency services.",
+        "With signs of concussion (headache, dizziness, nausea, confusion, drowsiness) they stop all sport or activity and see a doctor. Don't leave them alone for the first 24 hours."
+      ],
+      "note": "Even a bump that seems minor deserves close watching — some serious symptoms appear hours later. Also call 112 if clear fluid or blood runs from the nose or ears, or bruises appear around the eyes or behind the ears."
+    },
+    "kid": {
+      "title": "Bumped Head",
+      "steps": [
+        "Tell a grown-up right away, even if it doesn't seem too bad.",
+        "Sit still and hold a cold pack wrapped in cloth on the bump.",
+        "Tell a grown-up right away if you feel very sleepy, sick, dizzy, or see double.",
+        "Rest quietly for a while."
+      ],
+      "note": "Any bump on the head should always be checked by a grown-up, just to be safe."
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "headice",
+      "watch",
+      "call",
+      "pills",
+      "lie",
+      "calm"
+    ],
+    "kid": [
+      "tell",
+      "headice",
+      "watch",
+      "lie"
+    ]
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 0
+}

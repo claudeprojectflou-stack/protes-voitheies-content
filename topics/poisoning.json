@@ -1,0 +1,73 @@
+{
+  "id": "poisoning",
+  "g": "illness",
+  "sc": {
+    "adult": [
+      "away",
+      "poison",
+      "novomit",
+      "rinse20",
+      "recovery",
+      "cpr"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "poison",
+      "novomit"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Δηλητηρίαση",
+      "steps": [
+        "Απομάκρυνέ τον από το δηλητήριο χωρίς να κινδυνέψεις. Σε αέρια ή καπνό, βγάλ' τον σε καθαρό αέρα.",
+        "Κάλεσε το Κέντρο Δηλητηριάσεων (210 7793777) ή το 112. Κράτα τη συσκευασία και πες τι πήρε, πόσο και πότε.",
+        "Μην προκαλέσεις εμετό. Μη δώσεις γάλα, νερό ή κάρβουνο, εκτός αν σου το πει το Κέντρο Δηλητηριάσεων. Αν έχει ουσία στο στόμα, να ξεπλύνει και να φτύσει.",
+        "Ουσία στο δέρμα ή στα μάτια: βγάλε τα ρούχα και ξέπλυνε με άφθονο νερό.",
+        "Αν νυστάζει ή δεν ξυπνά αλλά αναπνέει, γύρισέ τον σε πλάγια θέση στην αριστερή πλευρά.",
+        "Αν δεν αναπνέει, ξεκίνα ΚΑΡΠΑ. Αν υπάρχει ουσία γύρω από το στόμα, κάνε μόνο συμπιέσεις, χωρίς εμφυσήσεις."
+      ],
+      "note": "Τροφική δηλητηρίαση: μικρές συχνές γουλιές υγρών για να μην αφυδατωθεί· γιατρός αν επιμένει, σε παιδιά και ηλικιωμένους. Μέθη: ζεστό μέρος, πλάγια θέση, ποτέ μόνος του."
+    },
+    "kid": {
+      "title": "Κατάπια Κάτι Επικίνδυνο",
+      "steps": [
+        "Αν εσύ ή ένας φίλος φάγατε ή ήπιατε κάτι άγνωστο (φάρμακα, καθαριστικά), μη φάτε άλλο.",
+        "Πες το αμέσως σε έναν μεγάλο, ακόμα κι αν φοβάσαι.",
+        "Δείξε του το κουτί ή το μπουκάλι.",
+        "Μην προσπαθήσεις να κάνεις εμετό."
+      ],
+      "note": "Φάρμακα και καθαριστικά δεν είναι καραμέλες ούτε χυμοί."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Poisoning",
+      "steps": [
+        "Move them away from the poison without putting yourself at risk. With gas or smoke, get them into fresh air.",
+        "Call the Poison Centre (210 7793777 in Greece) or 112. Keep the packaging and say what was taken, how much and when.",
+        "Don't make them vomit. Don't give milk, water or charcoal unless the Poison Centre tells you to. If there's substance in the mouth, they should rinse and spit.",
+        "Substance on skin or in eyes: remove clothing and rinse with plenty of water.",
+        "If they are drowsy or unresponsive but breathing, roll them onto their left side in the recovery position.",
+        "If they're not breathing, start CPR. If there's substance around the mouth, give compressions only, without rescue breaths."
+      ],
+      "note": "Food poisoning: small frequent sips of fluid to prevent dehydration; see a doctor if it persists, and for children and the elderly. Alcohol intoxication: warm place, recovery position, never left alone."
+    },
+    "kid": {
+      "title": "Swallowed Something Dangerous",
+      "steps": [
+        "If you or a friend ate or drank something unknown (medicine, cleaning liquid), don't have any more.",
+        "Tell a grown-up right away, even if you feel scared.",
+        "Show them the box or bottle.",
+        "Don't try to be sick."
+      ],
+      "note": "Medicines and cleaning products are not sweets or juice."
+    }
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 1
+}

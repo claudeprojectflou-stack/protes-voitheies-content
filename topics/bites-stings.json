@@ -1,0 +1,82 @@
+{
+  "id": "bites-stings",
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "sting",
+      "ice",
+      "call",
+      "bite",
+      "dont",
+      "tick",
+      "wash",
+      "jelly"
+    ],
+    "kid": [
+      "tell",
+      "sting",
+      "ice",
+      "call",
+      "lie"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Τσιμπήματα & Δαγκώματα",
+      "steps": [
+        "Μέλισσα ή σφήκα: ξύσε το κεντρί προς τα έξω με μια κάρτα ή το νύχι — μην το ζουλήξεις.",
+        "Πλύνε με νερό και βάλε πάγο σε σακουλάκι με νερό ή κρύο επίθεμα. Τσίμπημα μέσα στο στόμα ή στον λαιμό: κάλεσε το 112 και βάλε πάγο.",
+        "Πρήξιμο σε πρόσωπο ή λαιμό, δυσκολία στην αναπνοή ή ζάλη σημαίνουν σοβαρή αλλεργία: κάλεσε το 112.",
+        "Φίδι: κράτα τον ήρεμο και ξαπλωμένο, το μέλος ακίνητο και στο ύψος της καρδιάς ή πιο χαμηλά, βγάλε δαχτυλίδια και ρολόγια, σημείωσε την ώρα και κάλεσε το 112.",
+        "Στο δάγκωμα φιδιού ΟΧΙ κόψιμο, ρούφηγμα, πάγος, ζέστη, τρίψιμο ή δέσιμο — η παλιά οδηγία για «ισχαιμική περίδεση» δεν ισχύει πια.",
+        "Τσιμπούρι: πιάσ' το με τσιμπιδάκι κοντά στο δέρμα και τράβα σταθερά και αργά. Όχι βενζίνη, λάδι, φωτιά ή πάγο. Πλύνε και σημείωσε την ημερομηνία.",
+        "Δάγκωμα ζώου ή ανθρώπου: πλύνε πολύ καλά, κάλυψε και πήγαινε σε γιατρό (κίνδυνος λοίμωξης, τέτανος).",
+        "Μέδουσα: ξέπλυνε με θαλασσινό νερό (όχι γλυκό), βγάλε τα πλοκάμια με τσιμπιδάκι χωρίς τρίψιμο και βάλε το σημείο σε ζεστό νερό 40–45°C για 20–30 λεπτά (αλλιώς κρύο επίθεμα). Αχινός: βγάλε τα αγκάθια και πλύνε με σαπούνι και γλυκό νερό."
+      ],
+      "note": "Τα τσιμπήματα από αράχνες και σκορπιούς αντιμετωπίζονται όπως των εντόμων. Αν το σημείο κοκκινίσει, πρηστεί ή ζεσταθεί τις επόμενες μέρες, δες γιατρό."
+    },
+    "kid": {
+      "title": "Τσιμπήματα & Δαγκώματα",
+      "steps": [
+        "Πες αμέσως σε έναν μεγάλο τι σε τσίμπησε ή σε δάγκωσε.",
+        "Μην το ξύνεις. Ο μεγάλος θα βγάλει το κεντρί με μια κάρτα.",
+        "Κάτι κρύο πάνω στο σημείο το κάνει να πονάει λιγότερο.",
+        "Αν πρηστεί το πρόσωπό σου ή δυσκολεύεσαι να αναπνεύσεις, χρειάζεται 112 αμέσως.",
+        "Αν σε δάγκωσε φίδι, μείνε ξαπλωμένος και ακίνητος και περίμενε βοήθεια."
+      ],
+      "note": "Δεν πειράζουμε άγνωστα ζώα, φίδια, σφηκοφωλιές ή μέδουσες."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Bites & Stings",
+      "steps": [
+        "Bee or wasp: scrape the sting out sideways with a card or fingernail — don't squeeze it.",
+        "Wash with water and apply ice in a bag of water or a cold pack. A sting inside the mouth or throat: call 112 and apply ice.",
+        "Swelling of the face or throat, trouble breathing or dizziness mean a severe allergy: call 112.",
+        "Snake: keep them calm and lying down, the limb still and at or below heart level, remove rings and watches, note the time and call 112.",
+        "For a snake bite, NO cutting, sucking, ice, heat, rubbing or tying — the old advice to apply a tourniquet no longer applies.",
+        "Tick: grip it with tweezers close to the skin and pull steadily and slowly. No petrol, oil, fire or ice. Wash the area and note the date.",
+        "Animal or human bite: wash very thoroughly, cover it and see a doctor (infection risk, tetanus).",
+        "Jellyfish: rinse with sea water (not fresh), remove tentacles with tweezers without rubbing, and put the area in hot water at 40–45°C for 20–30 minutes (otherwise a cold pack). Sea urchin: remove the spines and wash with soap and fresh water."
+      ],
+      "note": "Spider and scorpion stings are treated like insect stings. If the area becomes red, swollen or hot over the next days, see a doctor."
+    },
+    "kid": {
+      "title": "Bites & Stings",
+      "steps": [
+        "Tell a grown-up right away what stung or bit you.",
+        "Don't scratch it. The grown-up will take the sting out with a card.",
+        "Something cold on the spot makes it hurt less.",
+        "If your face swells up or it's hard to breathe, you need 112 straight away.",
+        "If a snake bit you, lie still and wait for help."
+      ],
+      "note": "We don't touch strange animals, snakes, wasp nests or jellyfish."
+    }
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 0
+}

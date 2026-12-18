@@ -1,0 +1,76 @@
+{
+  "id": "choking",
+  "el": {
+    "adult": {
+      "title": "Πνιγμός",
+      "steps": [
+        "Ρώτα «Πνίγεσαι;». Αν μπορεί να βήξει ή να μιλήσει, ενθάρρυνέ το να συνεχίσει.",
+        "Αν δεν μπορεί να αναπνεύσει, να βήξει ή να μιλήσει, στάσου πίσω του και δώσε έως 5 δυνατά χτυπήματα στην πλάτη, ανάμεσα στις ωμοπλάτες.",
+        "Αν δεν βοηθήσει, κάνε έως 5 κοιλιακές ωθήσεις: γροθιά πάνω από τον αφαλό, κράτα την με το άλλο χέρι, τράβηξε απότομα μέσα και πάνω.",
+        "Εναλλάσσε 5 χτυπήματα στην πλάτη με 5 κοιλιακές ωθήσεις μέχρι να βγει το αντικείμενο. Μη βάζεις δάχτυλα στο στόμα στα τυφλά.",
+        "Κάλεσε το 112 αν η απόφραξη δεν λύνεται γρήγορα ή το άτομο χάσει τις αισθήσεις του.",
+        "Αν χάσει τις αισθήσεις του, ξάπλωσέ το στο έδαφος και ξεκίνα ΚΑΡΠΑ."
+      ],
+      "note": "Ποτέ μην κάνεις κοιλιακές ωθήσεις σε βρέφη κάτω του 1 έτους — χρησιμοποίησε χτυπήματα στην πλάτη και θωρακικές ωθήσεις, με καθοδήγηση εκπαιδευμένου ατόμου."
+    },
+    "kid": {
+      "title": "Πνιγμός",
+      "steps": [
+        "Αν ένας φίλος βήχει δυνατά, άφησέ τον να συνεχίσει — έτσι το σώμα του προσπαθεί να το βγάλει.",
+        "Αν δεν μπορεί να βήξει, να μιλήσει ή να αναπνεύσει, και κάνει το σήμα «πνίγομαι», αυτό είναι πολύ σοβαρό.",
+        "Βρες αμέσως έναν μεγάλο ή κάλεσε το 112.",
+        "Μην τον χτυπήσεις μόνος/η στην πλάτη, εκτός αν σου το πει κάποιος μεγάλος.",
+        "Μείνε κοντά του και βοήθησέ τον να μείνει όσο πιο ήρεμος γίνεται."
+      ],
+      "note": "Το διεθνές σήμα πνιγμού είναι τα δύο χέρια γύρω από το λαιμό. Αν το δεις, ζήτα βοήθεια γρήγορα!"
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Choking",
+      "steps": [
+        "Ask 'Are you choking?'. If they can cough or speak, encourage them to keep coughing.",
+        "If they can't breathe, cough or speak, stand behind them and give up to 5 firm back blows between the shoulder blades.",
+        "If that doesn't work, give up to 5 abdominal thrusts: fist above the navel, grasp it with the other hand, pull sharply inward and upward.",
+        "Alternate 5 back blows and 5 abdominal thrusts until the object comes out. Never sweep blindly in the mouth.",
+        "Call 112 if the blockage doesn't clear quickly or the person becomes unresponsive.",
+        "If they become unresponsive, lower them to the ground and start CPR."
+      ],
+      "note": "Never perform abdominal thrusts on infants under 1 year — use back blows and chest thrusts instead, with trained guidance."
+    },
+    "kid": {
+      "title": "Choking",
+      "steps": [
+        "If a friend is coughing hard, let them keep coughing — that's their body trying to clear it.",
+        "If they can't cough, talk, or breathe, and make an 'I'm choking' sign, that's a big emergency.",
+        "Get a grown-up immediately or call 112.",
+        "Don't hit them on the back yourself unless an adult tells you to.",
+        "Stay close and help them stay as calm as possible."
+      ],
+      "note": "The universal choking sign is both hands around the throat. If you see it, get help fast!"
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "cough",
+      "backblows",
+      "heimlich",
+      "backblows",
+      "call",
+      "cpr"
+    ],
+    "kid": [
+      "cough",
+      "tell",
+      "call",
+      "dont",
+      "calm"
+    ]
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 2
+}

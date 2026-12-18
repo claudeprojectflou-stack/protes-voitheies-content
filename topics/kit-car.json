@@ -1,0 +1,126 @@
+{
+  "id": "kit-car",
+  "g": "kit",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "car",
+      "checklist",
+      "expiry",
+      "storage"
+    ],
+    "kid": [
+      "car",
+      "tell",
+      "dont"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Φαρμακείο Αυτοκινήτου",
+      "steps": [
+        "Στην Ελλάδα κάθε αυτοκίνητο (όχι οι μοτοσικλέτες) πρέπει να έχει φαρμακείο κατά το πρότυπο DIN 13164:2022, σύμφωνα με την Υπουργική Απόφαση Δ30/45652/2026.",
+        "Να είναι εύκολα προσβάσιμο, ξεκλείδωτο και χωρίς άλλα πράγματα μέσα.",
+        "Τσέκαρε τα υποχρεωτικά υλικά στη λίστα. Όλα πρέπει να είναι εντός λήξης, σε καλή κατάσταση και με σήμανση CE.",
+        "Συμπλήρωσε ό,τι χρησιμοποιήθηκε. Μην αφήνεις φάρμακα στο αυτοκίνητο: η ζέστη τα χαλάει."
+      ],
+      "note": "Ο κανόνας μπορεί να αλλάξει· έλεγξε τι ισχύει όταν αγοράζεις φαρμακείο. Τα έτοιμα φαρμακεία γράφουν πάνω το DIN 13164."
+    },
+    "kid": {
+      "title": "Στο Αυτοκίνητο",
+      "steps": [
+        "Το αυτοκίνητο έχει κι αυτό φαρμακείο. Ρώτα πού είναι.",
+        "Αν γίνει κάτι στον δρόμο, μένουμε μέσα ή πίσω από το προστατευτικό κιγκλίδωμα, μακριά από τα αυτοκίνητα.",
+        "Φοράμε πάντα ζώνη και κάθεσαι στο παιδικό σου κάθισμα."
+      ],
+      "note": "Ο μεγάλος καλεί το 112 και φοράει το ανακλαστικό γιλέκο."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Car First-Aid Kit",
+      "steps": [
+        "In Greece every car (not motorcycles) must carry a first-aid kit to standard DIN 13164:2022, under Ministerial Decision Δ30/45652/2026.",
+        "It must be easy to reach, not locked, and hold nothing else.",
+        "Tick off the required items in the list. Everything must be in date, in good condition and CE-marked.",
+        "Replace whatever was used. Don't leave medicines in the car: heat ruins them."
+      ],
+      "note": "The rule may change; check what applies when you buy a kit. Ready-made kits say DIN 13164 on them."
+    },
+    "kid": {
+      "title": "In the Car",
+      "steps": [
+        "The car has a first-aid kit too. Ask where it is.",
+        "If something happens on the road, stay inside or behind the barrier, away from traffic.",
+        "Always wear your seatbelt and sit in your child seat."
+      ],
+      "note": "The grown-up calls 112 and puts on the high-visibility vest."
+    }
+  },
+  "list": {
+    "el": [
+      {
+        "h": "Υποχρεωτικά (DIN 13164:2022)",
+        "items": [
+          "Ισοθερμική κουβέρτα διάσωσης, τουλάχιστον 210×160 εκ.",
+          "Λευκοπλάστ 5 μ. × 2,5 εκ.",
+          "Σετ τσιρότα (14 τεμάχια)",
+          "Αποστειρωμένοι επίδεσμοι: 1 μικρός, 2 μεσαίοι, 1 μεγάλος",
+          "Αποστειρωμένο επίθεμα εγκαυμάτων 60×80 εκ.",
+          "Γάζες 10×10 εκ. (6 τεμάχια)",
+          "Ελαστικοί επίδεσμοι: 2 των 6 εκ. και 3 των 8 εκ.",
+          "Τριγωνικός επίδεσμος",
+          "Ψαλίδι πρώτων βοηθειών",
+          "Γάντια μιας χρήσης (4 τεμάχια)",
+          "Μαντηλάκια καθαρισμού δέρματος (2 τεμάχια)",
+          "Μάσκες IIR ή FFP2 (2 τεμάχια)",
+          "Εικονογραφημένες οδηγίες πρώτων βοηθειών"
+        ]
+      },
+      {
+        "h": "Χρήσιμα επιπλέον",
+        "items": [
+          "Ανακλαστικό γιλέκο",
+          "Τρίγωνο ασφαλείας",
+          "Φακός",
+          "Νερό",
+          "Φορτιστής κινητού"
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Required (DIN 13164:2022)",
+        "items": [
+          "Foil rescue blanket, at least 210×160 cm",
+          "Adhesive tape 5 m × 2.5 cm",
+          "Plaster set (14 pieces)",
+          "Sterile bandages: 1 small, 2 medium, 1 large",
+          "Sterile burn dressing 60×80 cm",
+          "Gauze pads 10×10 cm (6 pieces)",
+          "Elastic bandages: 2 × 6 cm and 3 × 8 cm",
+          "Triangular bandage",
+          "First-aid scissors",
+          "Disposable gloves (4)",
+          "Skin-cleansing wipes (2)",
+          "IIR or FFP2 masks (2)",
+          "Illustrated first-aid instructions"
+        ]
+      },
+      {
+        "h": "Useful extras",
+        "items": [
+          "High-visibility vest",
+          "Warning triangle",
+          "Torch",
+          "Water",
+          "Phone charger"
+        ]
+      }
+    ]
+  },
+  "src": [
+    "ya_car",
+    "ercfa"
+  ]
+}

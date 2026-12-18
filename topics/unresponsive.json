@@ -1,0 +1,76 @@
+{
+  "id": "unresponsive",
+  "el": {
+    "adult": {
+      "title": "Δεν αναπνέει – ΚΑΡΠΑ & Απινιδωτής",
+      "steps": [
+        "Βεβαιώσου ότι ο χώρος είναι ασφαλής. Κούνησε απαλά τους ώμους και ρώτα δυνατά «Είσαι καλά;».",
+        "Αν δεν απαντά, φώναξε για βοήθεια, κάλεσε 112 ή 166 (βάλε ανοιχτή ακρόαση) και ζήτα να φέρουν απινιδωτή (AED).",
+        "Γείρε το κεφάλι πίσω, σήκωσε το πιγούνι και έλεγξε έως 10 δευτερόλεπτα: βλέπω – ακούω – αισθάνομαι την αναπνοή.",
+        "Αν δεν αναπνέει φυσιολογικά: 30 συμπιέσεις στο κέντρο του θώρακα (βάθος 5–6 εκ., ρυθμός 100–120 το λεπτό) και μετά 2 εμφυσήσεις. Αν δεν ξέρεις εμφυσήσεις, κάνε μόνο συνεχείς συμπιέσεις.",
+        "Μόλις έρθει ο απινιδωτής, άνοιξέ τον, κόλλησε τα ηλεκτρόδια στο γυμνό στήθος και ακολούθησε τις φωνητικές οδηγίες του.",
+        "Αν αναπνέει αλλά δεν ξυπνά, γύρισέ τον σε πλάγια θέση ασφαλείας και παρακολούθησε την αναπνοή. Αν δεν αναπνέει, συνέχισε ΚΑΡΠΑ μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Σε παιδί ή σε θύμα πνιγμού, ξεκίνα με 5 εμφυσήσεις αν έχεις εκπαιδευτεί. Ο απινιδωτής χρησιμοποιείται σε ενήλικες και παιδιά· σε μικρά παιδιά με παιδικά ηλεκτρόδια, αν υπάρχουν. Ένα πιστοποιημένο σεμινάριο ΚΑΡΠΑ διδάσκει σωστά την τεχνική."
+    },
+    "kid": {
+      "title": "Αν Κάποιος Δεν Ξυπνάει",
+      "steps": [
+        "Δοκίμασε να πεις το όνομά του και χτύπησε απαλά τον ώμο του.",
+        "Αν δεν ξυπνήσει, αυτό είναι πολύ σοβαρό — βρες αμέσως έναν μεγάλο.",
+        "Αν είσαι μόνος/η, κάλεσε το 112 και πες τους ότι το άτομο δεν ξυπνάει.",
+        "Μην προσπαθήσεις να το κάνεις μόνος/η — αυτή η δουλειά είναι για μεγάλους και διασώστες.",
+        "Μείνε κοντά και μίλα ήρεμα μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Είναι σοβαρό, αλλά το να καλέσεις το 112 είναι το πιο σημαντικό πράγμα που μπορείς να κάνεις."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Not Breathing – CPR & Defibrillator",
+      "steps": [
+        "Make sure the area is safe. Gently shake the shoulders and ask loudly, 'Are you all right?'",
+        "If there is no response, shout for help, call 112 or 166 (on speaker) and ask someone to bring a defibrillator (AED).",
+        "Tilt the head back, lift the chin and check for up to 10 seconds: look, listen and feel for breathing.",
+        "If not breathing normally: 30 compressions in the centre of the chest (5–6 cm deep, 100–120 per minute), then 2 rescue breaths. If you are not trained in breaths, give continuous compressions only.",
+        "When the AED arrives, switch it on, stick the pads on the bare chest and follow its spoken instructions.",
+        "If they are breathing but not waking, roll them into the recovery position and keep watching their breathing. If not breathing, continue CPR until help arrives."
+      ],
+      "note": "For a child or a drowning victim, start with 5 rescue breaths if you are trained. A defibrillator can be used on adults and children; on small children with child pads if available. A certified CPR course teaches the technique properly."
+    },
+    "kid": {
+      "title": "If Someone Won't Wake Up",
+      "steps": [
+        "Try calling their name and gently tap their shoulder.",
+        "If they don't wake up, this is a big emergency — get a grown-up NOW.",
+        "If you're alone, call 112 and tell them the person won't wake up.",
+        "Don't try to do this by yourself — this job is for grown-ups and emergency workers.",
+        "Stay close and keep talking calmly until help arrives."
+      ],
+      "note": "This is serious, but calling 112 is the single most important thing you can do."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "check",
+      "call",
+      "airway",
+      "cpr",
+      "aed",
+      "recovery"
+    ],
+    "kid": [
+      "check",
+      "tell",
+      "call",
+      "dont",
+      "calm"
+    ]
+  },
+  "src": [
+    "ercbls",
+    "ifrc"
+  ],
+  "th": 3
+}

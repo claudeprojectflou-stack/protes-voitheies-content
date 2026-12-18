@@ -1,0 +1,73 @@
+{
+  "id": "low-sugar",
+  "g": "illness",
+  "sc": {
+    "adult": [
+      "meter",
+      "sugar",
+      "timer:10–15'",
+      "calm",
+      "glucagon",
+      "call"
+    ],
+    "kid": [
+      "tell",
+      "sugar",
+      "calm",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Υπογλυκαιμία (Χαμηλό σάκχαρο)",
+      "steps": [
+        "Σημάδια σε άτομο με διαβήτη: τρέμουλο, ιδρώτας, έντονη πείνα, αδυναμία, ταχυκαρδία, μούδιασμα γύρω από το στόμα, σύγχυση ή περίεργη συμπεριφορά.",
+        "Αν είναι ξύπνιος και καταπίνει, δώσε 15–20 γρ. ζάχαρη: ένα ποτήρι χυμό ή αναψυκτικό με ζάχαρη, 3–4 κουταλάκια ζάχαρη ή ταμπλέτες γλυκόζης.",
+        "Περίμενε 15 λεπτά και, αν υπάρχει μετρητής, ξαναμέτρησε. Αν δεν βελτιωθεί, δώσε ξανά.",
+        "Όταν νιώσει καλύτερα, να φάει κάτι πιο χορταστικό (ψωμί, φρυγανιές, μπισκότα).",
+        "Αν δεν είναι πλήρως ξύπνιος, μην του δώσεις τίποτα από το στόμα. Βάλ' τον σε πλάγια θέση ασφαλείας. Αν έχει γλυκαγόνη (ένεση ή σπρέι μύτης) και ξέρεις πώς, δώσ' τη.",
+        "Κάλεσε το 112 αν δεν συνέρχεται, αν χάσει τις αισθήσεις του ή αν δεν είσαι σίγουρος."
+      ],
+      "note": "Υψηλό σάκχαρο: δες το θέμα «Υπεργλυκαιμία». Αν δεν ξέρεις αν είναι χαμηλό ή υψηλό και ο άνθρωπος είναι ξύπνιος, δώσε ζάχαρη — δεν θα βλάψει."
+    },
+    "kid": {
+      "title": "Χαμηλό Ζάχαρο",
+      "steps": [
+        "Αν ένας φίλος με διαβήτη τρέμει, ιδρώνει ή φέρεται περίεργα, πες το αμέσως σε έναν μεγάλο.",
+        "Χρειάζεται κάτι γλυκό: χυμό ή καραμέλα.",
+        "Μείνε μαζί του μέχρι να νιώσει καλύτερα.",
+        "Αν δεν ξυπνάει ή δεν μπορεί να πιει, χρειάζεται 112."
+      ],
+      "note": "Τα παιδιά με διαβήτη συχνά έχουν μαζί τους κάτι γλυκό για αυτές τις στιγμές."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Low Blood Sugar (Hypoglycaemia)",
+      "steps": [
+        "Signs in a person with diabetes: shaking, sweating, intense hunger, weakness, fast heartbeat, tingling around the mouth, confusion or odd behaviour.",
+        "If they are awake and can swallow, give 15–20 g of sugar: a glass of juice or sugary soft drink, 3–4 teaspoons of sugar, or glucose tablets.",
+        "Wait 15 minutes and, if there's a meter, check again. If they're not better, give sugar again.",
+        "Once they feel better, they should eat something more filling (bread, crackers, biscuits).",
+        "If they're not fully awake, give nothing by mouth. Put them in the recovery position. If they have glucagon (injection or nasal spray) and you know how, give it.",
+        "Call 112 if they do not recover, become unresponsive, or you are unsure."
+      ],
+      "note": "High blood sugar: see 'High Blood Sugar'. If you can't tell whether it's low or high and they're awake, give sugar — it won't do harm."
+    },
+    "kid": {
+      "title": "Low Blood Sugar",
+      "steps": [
+        "If a friend with diabetes is shaky, sweaty or acting strangely, tell a grown-up straight away.",
+        "They need something sweet: juice or a sweet.",
+        "Stay with them until they feel better.",
+        "If they won't wake up or can't drink, they need 112."
+      ],
+      "note": "Children with diabetes often carry something sweet for moments like this."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 1
+}

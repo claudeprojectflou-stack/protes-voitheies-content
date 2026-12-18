@@ -1,0 +1,73 @@
+{
+  "id": "high-sugar",
+  "g": "illness",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "meter:high",
+      "thirst",
+      "pills",
+      "drink",
+      "breath",
+      "call"
+    ],
+    "kid": [
+      "tell",
+      "thirst",
+      "drink",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Υπεργλυκαιμία (Υψηλό σάκχαρο)",
+      "steps": [
+        "Σημάδια σε άτομο με διαβήτη: έντονη δίψα, συχνή ούρηση, κούραση, θολή όραση. Συνήθως έρχονται σιγά σιγά, μέσα σε ώρες ή μέρες.",
+        "Αν έχει μετρητή, ας μετρήσει το σάκχαρο και, αν του το έχει πει ο γιατρός, και τις κετόνες.",
+        "Βοήθησέ τον να ακολουθήσει το πλάνο του γιατρού του για την ινσουλίνη ή τα φάρμακά του. Μην του δώσεις εσύ ινσουλίνη.",
+        "Αν είναι ξύπνιος και καταπίνει, δώσε του νερό ή ροφήματα χωρίς ζάχαρη.",
+        "Επικίνδυνα σημάδια: έμετος, πόνος στην κοιλιά, γρήγορη βαθιά ανάσα, ανάσα που μυρίζει σαν φρούτο ή ασετόν, σύγχυση ή υπνηλία.",
+        "Τότε κάλεσε το 112. Αν χάσει τις αισθήσεις του και αναπνέει, βάλ' τον σε πλάγια θέση ασφαλείας και μην του δώσεις τίποτα από το στόμα."
+      ],
+      "note": "Αν δεν ξέρεις αν το σάκχαρο είναι χαμηλό ή υψηλό και ο άνθρωπος είναι ξύπνιος, δώσε ζάχαρη: το χαμηλό είναι πιο γρήγορο και πιο επικίνδυνο, ενώ στο υψηλό λίγη ζάχαρη δεν αλλάζει πολλά. Με επικίνδυνα σημάδια, να μην οδηγήσει ο ίδιος στο νοσοκομείο."
+    },
+    "kid": {
+      "title": "Πολύ Ζάχαρο",
+      "steps": [
+        "Αν ένας φίλος με διαβήτη διψάει πολύ, είναι πολύ κουρασμένος ή τον πονάει η κοιλιά, πες το αμέσως σε έναν μεγάλο.",
+        "Ο μεγάλος θα τον βοηθήσει να μετρήσει το ζάχαρο και να πάρει τα φάρμακά του.",
+        "Μπορεί να πιει νερό.",
+        "Αν κάνει εμετό, μπερδεύεται ή νυστάζει πολύ, χρειάζεται 112."
+      ],
+      "note": "Αν δεν ξέρετε αν το ζάχαρο είναι χαμηλό ή ψηλό, ο μεγάλος θα του δώσει κάτι γλυκό."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "High Blood Sugar (Hyperglycaemia)",
+      "steps": [
+        "Signs in a person with diabetes: strong thirst, peeing often, tiredness, blurred vision. They usually come on slowly, over hours or days.",
+        "If they have a meter, they should check their blood sugar and, if their doctor has told them to, their ketones.",
+        "Help them follow their doctor's plan for insulin or other medicines. Don't give insulin yourself.",
+        "If they are awake and can swallow, give water or sugar-free drinks.",
+        "Danger signs: vomiting, tummy pain, fast deep breathing, breath that smells fruity or like nail-polish remover, confusion or drowsiness.",
+        "Then call 112. If they lose consciousness but are breathing, put them in the recovery position and give nothing by mouth."
+      ],
+      "note": "If you can't tell whether their sugar is low or high and they are awake, give sugar: low sugar is faster and more dangerous, while a little sugar changes little when it's high. With danger signs, they must not drive themselves to hospital."
+    },
+    "kid": {
+      "title": "Too Much Sugar",
+      "steps": [
+        "If a friend with diabetes is very thirsty, very tired or has a tummy ache, tell a grown-up straight away.",
+        "The grown-up will help them check their sugar and take their medicine.",
+        "They can drink some water.",
+        "If they are sick, confused or very sleepy, they need 112."
+      ],
+      "note": "If nobody knows whether the sugar is low or high, the grown-up will give them something sweet."
+    }
+  },
+  "src": [
+    "ada",
+    "ifrc"
+  ]
+}

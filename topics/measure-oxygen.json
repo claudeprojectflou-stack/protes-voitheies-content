@@ -1,0 +1,153 @@
+{
+  "id": "measure-oxygen",
+  "g": "measure",
+  "th": 1,
+  "sc": {
+    "adult": [
+      "warm",
+      "oximeter",
+      "timer:30–60″",
+      "notebook",
+      "call"
+    ],
+    "kid": [
+      "oximeter",
+      "restsit",
+      "tell"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Οξυγόνο (Οξύμετρο)",
+      "steps": [
+        "Ζέστανε τα χέρια και βγάλε βερνίκι ή ψεύτικα νύχια. Τα κρύα χέρια και το βερνίκι δίνουν λάθος ένδειξη.",
+        "Ξεκουράσου 5 λεπτά. Βάλε το οξύμετρο στον δείκτη ή στον μέσο, με το χέρι ακίνητο στο ύψος της καρδιάς.",
+        "Περίμενε 30–60 δευτερόλεπτα να σταθεροποιηθεί η ένδειξη και κράτα τη σταθερή τιμή, όχι την πρώτη.",
+        "Η ένδειξη μπορεί να απέχει μερικές μονάδες από την πραγματική και σε σκουρόχρωμο δέρμα μπορεί να δείχνει ψηλότερα. Κοίτα και πώς είναι ο άνθρωπος, όχι μόνο τον αριθμό.",
+        "Κάλεσε 112 με 90% ή χαμηλότερα, ή με δύσπνοια σε ηρεμία, μπλε χείλη ή σύγχυση, ό,τι κι αν δείχνει το οξύμετρο."
+      ],
+      "note": "Το οξύμετρο δείχνει και σφυγμούς. Στο βουνό, σε μεγάλο υψόμετρο, το οξυγόνο πέφτει λίγο φυσιολογικά· όμως δύσπνοια σε ηρεμία, σύγχυση ή αστάθεια σημαίνουν: κατέβα αμέσως και ζήτα βοήθεια."
+    },
+    "kid": {
+      "title": "Πόσο Οξυγόνο Έχω;",
+      "steps": [
+        "Το οξύμετρο είναι ένα μικρό μανταλάκι που μπαίνει στο δάχτυλο και δεν πονάει.",
+        "Κάθεσαι ήσυχα και δεν κουνάς το χέρι μέχρι να βγει ο αριθμός.",
+        "Αν δυσκολεύεσαι να αναπνεύσεις ή τα χείλη σου γίνονται μπλε, φώναξε αμέσως έναν μεγάλο."
+      ],
+      "note": "Ένας καλός αριθμός είναι από 95 και πάνω."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Oxygen (Pulse Oximeter)",
+      "steps": [
+        "Warm your hands and remove nail polish or false nails. Cold hands and polish give wrong readings.",
+        "Rest for 5 minutes. Put the oximeter on the index or middle finger, hand still and at heart level.",
+        "Wait 30–60 seconds for the reading to settle and use the steady value, not the first one.",
+        "The reading can be a few points off the true value and can read higher on darker skin. Look at how the person is, not just the number.",
+        "Call 112 at 90% or lower, or with breathlessness at rest, blue lips or confusion, whatever the oximeter shows."
+      ],
+      "note": "The oximeter also shows the pulse. In the mountains, at high altitude, oxygen drops a little normally; but breathlessness at rest, confusion or unsteadiness mean: go down at once and get help."
+    },
+    "kid": {
+      "title": "How Much Oxygen Do I Have?",
+      "steps": [
+        "An oximeter is a small clip that goes on your finger and doesn't hurt.",
+        "Sit quietly and keep your hand still until the number shows.",
+        "If it's hard to breathe or your lips turn blue, call a grown-up straight away."
+      ],
+      "note": "A good number is 95 or more."
+    }
+  },
+  "ref": {
+    "el": [
+      {
+        "h": "Κορεσμός οξυγόνου (SpO₂) σε ηρεμία",
+        "rows": [
+          [
+            "g",
+            "95–100%",
+            "Φυσιολογικό"
+          ],
+          [
+            "y",
+            "91–94%",
+            "Χαμηλό — ξαναμέτρησε· αν μείνει, γιατρός την ίδια μέρα"
+          ],
+          [
+            "r",
+            "90% ή χαμηλότερα",
+            "Επείγον — 112"
+          ],
+          [
+            "r",
+            "Δύσπνοια, μπλε χείλη, σύγχυση",
+            "112, ό,τι κι αν δείχνει"
+          ]
+        ]
+      },
+      {
+        "h": "Ειδικές περιπτώσεις",
+        "rows": [
+          [
+            "b",
+            "Χρόνια πνευμονοπάθεια (π.χ. ΧΑΠ)",
+            "Συχνά στόχος 88–92% — ό,τι πει ο γιατρός"
+          ],
+          [
+            "y",
+            "Μεγάλο υψόμετρο",
+            "Λίγο χαμηλότερες τιμές· με συμπτώματα, κατέβα"
+          ]
+        ]
+      }
+    ],
+    "en": [
+      {
+        "h": "Oxygen saturation (SpO₂) at rest",
+        "rows": [
+          [
+            "g",
+            "95–100%",
+            "Normal"
+          ],
+          [
+            "y",
+            "91–94%",
+            "Low — recheck; if it stays, see a doctor the same day"
+          ],
+          [
+            "r",
+            "90% or lower",
+            "Emergency — 112"
+          ],
+          [
+            "r",
+            "Breathlessness, blue lips, confusion",
+            "112, whatever it reads"
+          ]
+        ]
+      },
+      {
+        "h": "Special cases",
+        "rows": [
+          [
+            "b",
+            "Chronic lung disease (e.g. COPD)",
+            "Often a target of 88–92% — as the doctor says"
+          ],
+          [
+            "y",
+            "High altitude",
+            "Slightly lower values; with symptoms, go down"
+          ]
+        ]
+      }
+    ]
+  },
+  "src": [
+    "who_ox",
+    "ercfa"
+  ]
+}

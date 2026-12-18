@@ -1,0 +1,73 @@
+{
+  "id": "fractures",
+  "el": {
+    "adult": {
+      "title": "Κατάγματα",
+      "steps": [
+        "Κράτα το άτομο ακίνητο και μην μετακινείς το τραυματισμένο σημείο, εκτός αν υπάρχει άμεσος κίνδυνος.",
+        "Κάλεσε το 112 για ύποπτα κατάγματα κεφαλιού, αυχένα, πλάτης, ισχίου ή ποδιού.",
+        "Στήριξε το σημείο στη θέση που το βρήκες — μην προσπαθήσεις να το ισιώσεις.",
+        "Βάλε κρύα κομπρέσα τυλιγμένη σε ύφασμα για να μειώσεις το πρήξιμο.",
+        "Αν είσαι εκπαιδευμένος/η, μπορείς να ακινητοποιήσεις το σημείο μέχρι να έρθει βοήθεια.",
+        "Πρόσεξε για σημάδια καταπληξίας — χλωμό δέρμα, γρήγορη αναπνοή, ζάλη — και κράτα το άτομο ζεστό."
+      ],
+      "note": "Ποτέ μην προσπαθήσεις να βάλεις μόνος/η σου ένα οστό στη θέση του ή να ισιώσεις ένα παραμορφωμένο άκρο."
+    },
+    "kid": {
+      "title": "Σπασμένα Κόκαλα",
+      "steps": [
+        "Αν ένα κόκαλο φαίνεται λυγισμένο περίεργα ή κάποιος δεν μπορεί να το κουνήσει, μην το αγγίξεις.",
+        "Πες αμέσως σε έναν μεγάλο ή κάλεσε το 112.",
+        "Βοήθησε τον φίλο σου να μείνει ακίνητος και ήρεμος.",
+        "Μην αφήσεις κανέναν να προσπαθήσει να κουνήσει το χτυπημένο χέρι ή πόδι."
+      ],
+      "note": "Είναι καλύτερα να αφήνεις τους μεγάλους και τους γιατρούς να φροντίζουν τα σπασμένα κόκαλα — η δική σου δουλειά είναι να φέρεις γρήγορα βοήθεια."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Fractures",
+      "steps": [
+        "Keep the person still and don't move the injured area unless there's immediate danger.",
+        "Call 112 for suspected fractures of the head, neck, back, hip, or leg.",
+        "Support the area in the position found — don't try to straighten it.",
+        "Apply a cold pack wrapped in cloth to reduce swelling.",
+        "If trained, you may splint the area to prevent movement before help arrives.",
+        "Watch for signs of shock — pale skin, rapid breathing, dizziness — and keep the person warm."
+      ],
+      "note": "Never try to push a bone back into place or straighten a deformed limb yourself."
+    },
+    "kid": {
+      "title": "Broken Bones",
+      "steps": [
+        "If a bone looks bent wrong or someone can't move it, don't touch it.",
+        "Tell a grown-up right away or call 112.",
+        "Help your friend stay still and calm.",
+        "Don't let anyone try to move the hurt arm or leg."
+      ],
+      "note": "It's best to let grown-ups and doctors handle broken bones — your job is to get help fast."
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "dont",
+      "call",
+      "calm",
+      "ice",
+      "splint",
+      "legsup"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "calm",
+      "lie"
+    ]
+  },
+  "src": [
+    "ifrc",
+    "ercfa"
+  ],
+  "th": 4
+}

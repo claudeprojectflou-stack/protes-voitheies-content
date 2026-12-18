@@ -1,0 +1,72 @@
+{
+  "id": "mild-allergy",
+  "g": "illness",
+  "th": 0,
+  "sc": {
+    "adult": [
+      "hives",
+      "dont",
+      "coldpack",
+      "antihist",
+      "watch2",
+      "call"
+    ],
+    "kid": [
+      "hives",
+      "tell",
+      "coldpack",
+      "call"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Ήπια Αλλεργική Αντίδραση",
+      "steps": [
+        "Σημάδια: φαγούρα, κόκκινα εξανθήματα (κνίδωση) σε ένα σημείο, φτάρνισμα, μύτη που τρέχει, κόκκινα δακρυσμένα μάτια.",
+        "Απομάκρυνε την αιτία: σταμάτα το φαγητό ή το φάρμακο, ξέπλυνε το δέρμα με νερό, απομακρύνσου από το φυτό ή το ζώο.",
+        "Για τη φαγούρα βάλε δροσερές κομπρέσες στο σημείο. Μην ξύνεται.",
+        "Αν έχει δικό του αντιισταμινικό ή του το έχει πει γιατρός ή φαρμακοποιός, ας το πάρει όπως γράφει η συσκευασία. Στα παιδιά, μόνο με οδηγία γιατρού.",
+        "Μείνε μαζί του και πρόσεχέ τον για 1–2 ώρες, γιατί τα συμπτώματα μπορεί να χειροτερέψουν.",
+        "Κάλεσε αμέσως το 112 αν πρηστούν χείλη, γλώσσα ή λαιμός, αν δυσκολευτεί να αναπνεύσει ή να καταπιεί, αν ζαλιστεί ή αν τα εξανθήματα απλωθούν σε όλο το σώμα."
+      ],
+      "note": "Συμπτώματα σε δύο σημεία μαζί (π.χ. εξανθήματα και βήχας ή εμετός) μπορεί να είναι αρχή αναφυλαξίας. Αν έχει σχέδιο δράσης από τον γιατρό του ή αυτοέγχυση επινεφρίνης, ακολούθησέ το χωρίς καθυστέρηση."
+    },
+    "kid": {
+      "title": "Μικρή Αλλεργία",
+      "steps": [
+        "Αν σε τρώει το δέρμα, βγάλεις κόκκινα σημάδια ή φταρνίζεσαι πολύ, πες το σε έναν μεγάλο.",
+        "Πες του τι έφαγες ή τι άγγιξες λίγο πριν.",
+        "Ένα δροσερό πανί βοηθάει στη φαγούρα. Μην ξύνεσαι.",
+        "Αν πρηστούν τα χείλη ή δυσκολεύεσαι να αναπνεύσεις, ο μεγάλος καλεί αμέσως το 112."
+      ],
+      "note": "Αν ξέρεις ότι έχεις αλλεργία, πες το στους δασκάλους και στους φίλους σου."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Mild Allergic Reaction",
+      "steps": [
+        "Signs: itching, a red rash (hives) in one area, sneezing, a runny nose, red watery eyes.",
+        "Remove the cause: stop the food or medicine, rinse the skin with water, move away from the plant or animal.",
+        "For itching, put cool compresses on the area. Try not to scratch.",
+        "If they have their own antihistamine, or a doctor or pharmacist has advised one, they can take it as the pack says. For children, only on a doctor's advice.",
+        "Stay with them and watch them for 1–2 hours, because symptoms can get worse.",
+        "Call 112 straight away if the lips, tongue or throat swell, if breathing or swallowing gets hard, if they feel faint, or if the rash spreads all over the body."
+      ],
+      "note": "Symptoms in two parts of the body at once (for example a rash plus coughing or vomiting) can be the start of anaphylaxis. If they have an action plan from their doctor or an adrenaline pen, follow it without delay."
+    },
+    "kid": {
+      "title": "Small Allergy",
+      "steps": [
+        "If your skin itches, you get red spots or you sneeze a lot, tell a grown-up.",
+        "Tell them what you ate or touched just before.",
+        "A cool cloth helps the itching. Try not to scratch.",
+        "If your lips swell or it's hard to breathe, the grown-up calls 112 straight away."
+      ],
+      "note": "If you know you have an allergy, tell your teachers and friends."
+    }
+  },
+  "src": [
+    "ifrc"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "sprains",
+  "el": {
+    "adult": {
+      "title": "Διαστρέμματα",
+      "steps": [
+        "Ξεκούρασε το τραυματισμένο σημείο και απόφυγε να ακουμπάς βάρος σε αυτό.",
+        "Βάλε πάγο ή κάτι κρύο έως 20 λεπτά κάθε φορά, με ύφασμα ανάμεσα — περισσότερη ώρα μπορεί να βλάψει το δέρμα.",
+        "Κάνε απαλή συμπίεση με ελαστικό επίδεσμο — όχι τόσο σφιχτά που να προκαλεί μούδιασμα.",
+        "Ανύψωσε το σημείο πάνω από το ύψος της καρδιάς όταν γίνεται.",
+        "Επανέλαβε την ψύξη κάθε 2–3 ώρες την πρώτη μέρα.",
+        "Επισκέψου γιατρό αν υπάρχει έντονος πόνος, μεγάλο πρήξιμο, ή το άτομο δεν μπορεί καθόλου να πατήσει."
+      ],
+      "note": "Αυτή είναι η μέθοδος R.I.C.E.: Ανάπαυση, Πάγος, Συμπίεση, Ανύψωση."
+    },
+    "kid": {
+      "title": "Στραμπούληγμα Ποδιού ή Χεριού",
+      "steps": [
+        "Σταμάτα να κινείσαι και κάτσε κάτω — μην περπατάς πάνω του.",
+        "Πες σε έναν μεγάλο τι έγινε.",
+        "Ζήτα κρύα κομπρέσα ή πάγο τυλιγμένο σε ύφασμα για να το βάλεις πάνω.",
+        "Προσπάθησε να το κρατάς ψηλά πάνω σε ένα μαξιλάρι."
+      ],
+      "note": "Η ανάπαυση βοηθάει πολύ να νιώσεις καλύτερα πιο γρήγορα — προσπάθησε να μην τρέχεις πάνω του!"
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Sprains & Strains",
+      "steps": [
+        "Rest the injured area and avoid putting weight on it.",
+        "Apply ice or something cold for up to 20 minutes at a time, with a cloth in between — longer can damage the skin.",
+        "Compress gently with an elastic bandage — not so tight it causes numbness.",
+        "Elevate the area above heart level when possible.",
+        "Repeat icing every 2–3 hours for the first day.",
+        "See a doctor if there's severe pain, major swelling, or the person can't bear weight at all."
+      ],
+      "note": "This is the R.I.C.E. method: Rest, Ice, Compression, Elevation."
+    },
+    "kid": {
+      "title": "Twisted Ankle or Wrist",
+      "steps": [
+        "Stop moving and sit down — don't walk on it.",
+        "Tell a grown-up what happened.",
+        "Ask for a cold pack or ice wrapped in a cloth to put on it.",
+        "Try to keep it propped up on a pillow."
+      ],
+      "note": "Resting it really helps it feel better faster — try not to run around on it!"
+    }
+  },
+  "g": "injury",
+  "sc": {
+    "adult": [
+      "lie",
+      "ice",
+      "bandage",
+      "legrest",
+      "timer:2–3 h",
+      "doctor"
+    ],
+    "kid": [
+      "dont",
+      "tell",
+      "ice",
+      "legrest"
+    ]
+  },
+  "src": [
+    "ifrc"
+  ],
+  "th": 1
+}

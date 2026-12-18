@@ -1,0 +1,73 @@
+{
+  "id": "heart-attack",
+  "g": "life",
+  "sc": {
+    "adult": [
+      "chest",
+      "call",
+      "calm",
+      "pills",
+      "watch",
+      "cpr"
+    ],
+    "kid": [
+      "chest",
+      "tell",
+      "call",
+      "calm"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Πόνος στο Στήθος – Έμφραγμα",
+      "steps": [
+        "Αναγνώρισε τα σημάδια: σφίξιμο ή πόνος στο μέσο του στήθους, που μπορεί να απλώνεται στο χέρι (συνήθως το αριστερό), τον λαιμό, το σαγόνι ή την πλάτη, με ιδρώτα, ναυτία ή δύσπνοια.",
+        "Κάλεσε αμέσως το 112 ή το 166.",
+        "Σταμάτα κάθε δραστηριότητα. Βάλε τον να καθίσει αναπαυτικά, μισοξαπλωμένος, και χαλάρωσε τα σφιχτά ρούχα.",
+        "Αν έχει φάρμακα για στηθάγχη από τον γιατρό του, βοήθησέ τον να τα πάρει. Αν δεν έχει αλλεργία στην ασπιρίνη, ενθάρρυνέ τον να μασήσει ασπιρίνη 150–500 mg (π.χ. μία των 500 mg ή δύο των 100 mg).",
+        "Μείνε μαζί του, καθησύχασέ τον και παρακολούθησε την αναπνοή και το επίπεδο συνείδησης.",
+        "Αν χάσει τις αισθήσεις του και δεν αναπνέει, ξεκίνα ΚΑΡΠΑ και ζήτα απινιδωτή."
+      ],
+      "note": "Πόνος που κρατά πάνω από 10 λεπτά και δεν υποχωρεί με ξεκούραση ή με τα φάρμακά του πρέπει να θεωρείται έμφραγμα μέχρι να αποδειχθεί το αντίθετο. Στηθάγχη: πόνος ή σφίξιμο στο στήθος σε κόπωση, κρύο ή άγχος, που υποχωρεί με ξεκούραση. Αν εμφανίζεται για πρώτη φορά, πήγαινε αμέσως στο νοσοκομείο."
+    },
+    "kid": {
+      "title": "Πόνος στο Στήθος",
+      "steps": [
+        "Αν ένας μεγάλος πιάνει το στήθος του, πονάει και ιδρώνει, είναι πολύ σοβαρό.",
+        "Φώναξε αμέσως έναν άλλο μεγάλο.",
+        "Αν δεν υπάρχει κανείς, κάλεσε το 112 και πες «πονάει το στήθος του».",
+        "Μείνε κοντά του και πες του να καθίσει ήρεμα μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Δεν χρειάζεται να κάνεις κάτι δύσκολο — το να καλέσεις βοήθεια γρήγορα είναι το πιο σημαντικό."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Chest Pain – Heart Attack",
+      "steps": [
+        "Recognise the signs: tightness or pain in the centre of the chest that may spread to an arm (usually the left), neck, jaw or back, with sweating, nausea or shortness of breath.",
+        "Call 112 or 166 immediately.",
+        "Stop all activity. Sit them down comfortably, half-sitting, and loosen tight clothing.",
+        "If they have angina medication from their doctor, help them take it. If they aren't allergic to aspirin, encourage them to chew 150–500 mg of aspirin (e.g. one 300 mg tablet).",
+        "Stay with them, reassure them, and watch their breathing and level of response.",
+        "If they become unresponsive and stop breathing, start CPR and ask for a defibrillator."
+      ],
+      "note": "Pain lasting more than 10 minutes that does not ease with rest or their own medication should be treated as a heart attack until proven otherwise. Angina: chest pain or tightness during exertion, cold or stress that eases with rest. If it happens for the first time, go to hospital straight away."
+    },
+    "kid": {
+      "title": "Chest Pain",
+      "steps": [
+        "If a grown-up is holding their chest, in pain and sweating, it is very serious.",
+        "Shout for another grown-up right away.",
+        "If nobody is there, call 112 and say 'their chest hurts'.",
+        "Stay close and tell them to sit quietly until help comes."
+      ],
+      "note": "You don't have to do anything difficult — calling for help quickly is the most important thing."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 0
+}

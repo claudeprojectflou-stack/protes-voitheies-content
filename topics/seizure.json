@@ -1,0 +1,72 @@
+{
+  "id": "seizure",
+  "g": "illness",
+  "sc": {
+    "adult": [
+      "seizure",
+      "dont",
+      "timer",
+      "recovery",
+      "calm",
+      "call"
+    ],
+    "kid": [
+      "tell",
+      "seizure",
+      "dont",
+      "calm"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Επιληπτική Κρίση – Σπασμοί",
+      "steps": [
+        "Προστάτεψέ τον: απομάκρυνε έπιπλα και αντικείμενα και βάλε κάτι μαλακό κάτω από το κεφάλι του.",
+        "Μην τον κρατάς ακίνητο και μη βάλεις τίποτα στο στόμα του.",
+        "Χρονομέτρησε πόσο διαρκεί η κρίση.",
+        "Όταν σταματήσουν οι σπασμοί, έλεγξε την αναπνοή και γύρισέ τον σε πλάγια θέση ασφαλείας.",
+        "Μείνε μαζί του μέχρι να συνέλθει πλήρως — μπορεί να είναι μπερδεμένος ή νυσταγμένος.",
+        "Κάλεσε το 112 αν κρατήσει πάνω από 5 λεπτά, αν επαναληφθεί, αν είναι η πρώτη φορά, αν τραυματίστηκε, αν είναι έγκυος ή διαβητικός, ή αν δεν ξυπνά μέσα σε 10 λεπτά."
+      ],
+      "note": "Πυρετικοί σπασμοί σε μικρά παιδιά: ίδια αντιμετώπιση, και επιπλέον βγάλε τα πολλά ρούχα για να πέσει η θερμοκρασία. Χρειάζεται εξέταση από γιατρό."
+    },
+    "kid": {
+      "title": "Σπασμοί",
+      "steps": [
+        "Αν κάποιος πέσει και τρέμει όλο του το σώμα, φώναξε αμέσως έναν μεγάλο.",
+        "Απομάκρυνε παιχνίδια και καρέκλες από κοντά του για να μη χτυπήσει.",
+        "Μην τον κρατάς και μη βάλεις τίποτα στο στόμα του.",
+        "Μείνε κοντά του. Συνήθως σταματά μόνο του σε λίγα λεπτά."
+      ],
+      "note": "Φαίνεται τρομακτικό, αλλά δεν πονάει και δεν κολλάει."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Seizure – Convulsions",
+      "steps": [
+        "Protect them: move furniture and objects away and put something soft under their head.",
+        "Do not hold them down and do not put anything in their mouth.",
+        "Time how long the seizure lasts.",
+        "When the jerking stops, check their breathing and roll them into the recovery position.",
+        "Stay with them until they are fully alert — they may be confused or sleepy.",
+        "Call 112 if it lasts more than 5 minutes, repeats, is their first seizure, they are injured, pregnant or diabetic, or they do not wake within 10 minutes."
+      ],
+      "note": "Febrile seizures in young children: same care, and also remove extra clothing to bring the temperature down. They need to be seen by a doctor."
+    },
+    "kid": {
+      "title": "Seizure",
+      "steps": [
+        "If someone falls and their whole body shakes, shout for a grown-up right away.",
+        "Move toys and chairs away so they don't get hurt.",
+        "Don't hold them and don't put anything in their mouth.",
+        "Stay close. It usually stops by itself in a few minutes."
+      ],
+      "note": "It looks scary, but it doesn't hurt them and you can't catch it."
+    }
+  },
+  "src": [
+    "ifrc"
+  ],
+  "th": 0
+}

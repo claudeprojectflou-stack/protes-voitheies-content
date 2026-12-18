@@ -1,0 +1,73 @@
+{
+  "id": "choking-infant",
+  "el": {
+    "adult": {
+      "title": "Πνιγμονή σε Βρέφος & Μικρό Παιδί",
+      "steps": [
+        "Σημάδια σοβαρής πνιγμονής: δεν μπορεί να κλάψει, να βήξει ή να αναπνεύσει και το πρόσωπο μελανιάζει. Αν βήχει δυνατά, άφησέ το να βήχει.",
+        "Βρέφος κάτω του 1 έτους: ξάπλωσέ το μπρούμυτα πάνω στον πήχη σου, με το κεφάλι χαμηλότερα και το σαγόνι στηριγμένο στο χέρι σου. Δώσε έως 5 χτυπήματα με τη βάση της παλάμης ανάμεσα στις ωμοπλάτες.",
+        "Αν δεν βγει, γύρισέ το ανάσκελα, πάλι με το κεφάλι χαμηλά, και κάνε έως 5 θωρακικές ωθήσεις με δύο δάχτυλα στο κέντρο του στήθους, λίγο κάτω από τις θηλές.",
+        "Παιδί άνω του 1 έτους: έως 5 χτυπήματα στην πλάτη και μετά έως 5 κοιλιακές ωθήσεις, όπως στον ενήλικα.",
+        "Συνέχισε να τα εναλλάσσεις μέχρι να βγει το αντικείμενο. Βγάλε από το στόμα μόνο ό,τι βλέπεις καθαρά — μην ψάχνεις στα τυφλά με τα δάχτυλα.",
+        "Κάλεσε το 112 με ανοιχτή ακρόαση. Αν χάσει τις αισθήσεις του, ξεκίνα ΚΑΡΠΑ βρέφους ή παιδιού."
+      ],
+      "note": "Ποτέ κοιλιακές ωθήσεις σε βρέφος κάτω του 1 έτους. Ακόμα κι αν το αντικείμενο βγει, το παιδί πρέπει να εξεταστεί από γιατρό."
+    },
+    "kid": {
+      "title": "Ένα Μωρό Πνίγεται",
+      "steps": [
+        "Αν ένα μωρό ή ένα μικρό παιδί δεν μπορεί να κλάψει, να βήξει ή να αναπνεύσει, είναι πολύ σοβαρό.",
+        "Φώναξε αμέσως δυνατά έναν μεγάλο.",
+        "Αν δεν υπάρχει μεγάλος, κάλεσε το 112 και πες «το μωρό πνίγεται».",
+        "Μη βάλεις τα δάχτυλά σου στο στόμα του."
+      ],
+      "note": "Κέρματα, μπαταρίες, μπαλόνια και μικρά παιχνίδια μακριά από τα μωρά — τα καταπίνουν πολύ εύκολα."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Choking in a Baby or Young Child",
+      "steps": [
+        "Signs of severe choking: they cannot cry, cough or breathe and the face turns blue. If they are coughing hard, let them keep coughing.",
+        "Baby under 1 year: lay them face down along your forearm, head lower than the body, supporting the jaw with your hand. Give up to 5 back blows with the heel of your hand between the shoulder blades.",
+        "If that fails, turn them onto their back, head still low, and give up to 5 chest thrusts with two fingers in the centre of the chest, just below the nipple line.",
+        "Child over 1 year: up to 5 back blows, then up to 5 abdominal thrusts, as for an adult.",
+        "Keep alternating until the object comes out. Only remove something from the mouth if you can clearly see it — never sweep blindly with your fingers.",
+        "Call 112 on speaker. If they become unresponsive, start baby or child CPR."
+      ],
+      "note": "Never give abdominal thrusts to a baby under 1 year. Even if the object comes out, the child must be checked by a doctor."
+    },
+    "kid": {
+      "title": "A Baby Is Choking",
+      "steps": [
+        "If a baby or small child cannot cry, cough or breathe, it is very serious.",
+        "Shout loudly for a grown-up straight away.",
+        "If there is no grown-up, call 112 and say 'the baby is choking'.",
+        "Don't put your fingers in the baby's mouth."
+      ],
+      "note": "Coins, batteries, balloons and small toys stay away from babies — they swallow them very easily."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "cough",
+      "baby",
+      "babycpr",
+      "heimlich",
+      "dont",
+      "call"
+    ],
+    "kid": [
+      "cough",
+      "tell",
+      "call",
+      "dont"
+    ]
+  },
+  "th": 1,
+  "src": [
+    "ercpls",
+    "ifrc"
+  ]
+}

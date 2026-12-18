@@ -1,0 +1,72 @@
+{
+  "id": "co-smoke",
+  "el": {
+    "adult": {
+      "title": "Μονοξείδιο του Άνθρακα & Καπνός",
+      "steps": [
+        "Σημάδια: πονοκέφαλος, ζάλη, ναυτία, υπνηλία και σύγχυση, συχνά σε πολλά άτομα μαζί, κοντά σε τζάκι, μαγκάλι, σόμπα, θερμοσίφωνα ή αυτοκίνητο σε κλειστό χώρο.",
+        "Μην ανάψεις αναπτήρα, σπίρτα ή διακόπτες. Αν γίνεται με ασφάλεια, κλείσε την πηγή και άνοιξε πόρτες και παράθυρα.",
+        "Βγάλε τον σε καθαρό αέρα μόνο αν δεν κινδυνεύεις κι εσύ. Μην μπαίνεις σε χώρο γεμάτο καπνό.",
+        "Κάλεσε το 112 ή το 166, ακόμα κι αν νιώθει καλύτερα.",
+        "Αν δεν ξυπνά αλλά αναπνέει, βάλ' τον σε πλάγια θέση ασφαλείας. Αν δεν αναπνέει, ξεκίνα ΚΑΡΠΑ.",
+        "Μείνε μαζί του και παρακολούθησε την αναπνοή μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Το μονοξείδιο δεν έχει χρώμα, οσμή ούτε γεύση. Ένας ανιχνευτής μονοξειδίου στο σπίτι σώζει ζωές· ποτέ μαγκάλι ή γεννήτρια σε κλειστό χώρο."
+    },
+    "kid": {
+      "title": "Καπνός ή Αέριο στο Σπίτι",
+      "steps": [
+        "Αν μυρίσεις καπνό ή αέριο, ή όλοι στο σπίτι πονάνε στο κεφάλι και νυστάζουν, πες το αμέσως σε έναν μεγάλο.",
+        "Βγείτε όλοι έξω στον καθαρό αέρα.",
+        "Μην ανάψεις φως, σπίρτα ή αναπτήρα.",
+        "Από έξω, κάλεσε το 112."
+      ],
+      "note": "Σε φωτιά, πήγαινε σκυφτά κάτω από τον καπνό και μην ξαναμπείς μέσα για τίποτα."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Carbon Monoxide & Smoke",
+      "steps": [
+        "Signs: headache, dizziness, nausea, drowsiness and confusion, often in several people at once, near a fireplace, brazier, heater, water heater or a car in an enclosed space.",
+        "Do not light a lighter or match or use switches. If it is safe, turn off the source and open doors and windows.",
+        "Get them into fresh air only if you are not putting yourself at risk. Do not enter a smoke-filled room.",
+        "Call 112 or 166, even if they feel better.",
+        "If they are unresponsive but breathing, put them in the recovery position. If they are not breathing, start CPR.",
+        "Stay with them and watch their breathing until help arrives."
+      ],
+      "note": "Carbon monoxide has no colour, smell or taste. A CO detector at home saves lives; never use a brazier or generator indoors."
+    },
+    "kid": {
+      "title": "Smoke or Gas at Home",
+      "steps": [
+        "If you smell smoke or gas, or everyone at home has a headache and feels sleepy, tell a grown-up straight away.",
+        "Everyone goes outside into fresh air.",
+        "Don't switch on lights or use matches or lighters.",
+        "Once outside, call 112."
+      ],
+      "note": "In a fire, stay low under the smoke and never go back inside for anything."
+    }
+  },
+  "g": "illness",
+  "sc": {
+    "adult": [
+      "watch",
+      "window",
+      "away",
+      "call",
+      "recovery",
+      "watch"
+    ],
+    "kid": [
+      "tell",
+      "away",
+      "dont",
+      "call"
+    ]
+  },
+  "th": 1,
+  "src": [
+    "ifrc"
+  ]
+}

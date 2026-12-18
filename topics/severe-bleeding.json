@@ -1,0 +1,76 @@
+{
+  "id": "severe-bleeding",
+  "el": {
+    "adult": {
+      "title": "Σοβαρή Αιμορραγία",
+      "steps": [
+        "Κάλεσε αμέσως το 112 αν η αιμορραγία είναι έντονη ή δεν σταματά.",
+        "Φόρεσε γάντια αν έχεις, και κάνε σταθερή, άμεση πίεση στο τραύμα με καθαρό ύφασμα.",
+        "Συνέχισε την πίεση χωρίς να σηκώνεις το ύφασμα για να κοιτάξεις — πρόσθεσε κι άλλα στρώματα από πάνω αν χρειαστεί.",
+        "Αν η αιμορραγία από χέρι ή πόδι δεν σταματά με την πίεση, βάλε ισχαιμική περίδεση (tourniquet) 5–7 εκ. πάνω από το τραύμα, όχι πάνω σε άρθρωση. Σφίξε μέχρι να σταματήσει, γράψε την ώρα και μην τη χαλαρώσεις.",
+        "Μόλις ελεγχθεί η αιμορραγία, δέσε σταθερά έναν επίδεσμο — όχι τόσο σφιχτά που να κόβει την κυκλοφορία.",
+        "Πρόσεξε για σοκ: χλωμό, κρύο, ιδρωμένο δέρμα, γρήγορος σφυγμός, ζάλη, δίψα. Ξάπλωσέ τον, σκέπασέ τον για να μην κρυώσει και μην του δώσεις φαγητό ή ποτό."
+      ],
+      "note": "Ποτέ μην αφαιρείς αντικείμενο καρφωμένο σε τραύμα — βάλε επιθέματα γύρω του. Κομμένο μέλος: τύλιξέ το σε υγρή αποστειρωμένη γάζα, βάλ' το σε σακούλα και τη σακούλα σε νερό με πάγο — ποτέ απευθείας πάνω σε πάγο."
+    },
+    "kid": {
+      "title": "Πολύ Αίμα",
+      "steps": [
+        "Αν δεις πολύ αίμα, πες αμέσως σε έναν μεγάλο ή κάλεσε το 112.",
+        "Αν πρέπει να βοηθήσεις, πίεσε ένα καθαρό ύφασμα ή πετσέτα σταθερά πάνω στην πληγή.",
+        "Συνέχισε να πιέζεις — μην κοιτάξεις από κάτω!",
+        "Αν το αίμα περνάει το ύφασμα, βάλε κι άλλο από πάνω και πίεσε πιο δυνατά.",
+        "Μείνε ήρεμος/η και μίλα απαλά στον φίλο σου."
+      ],
+      "note": "Λίγο αίμα φαίνεται πολύ — προσπάθησε να μείνεις ήρεμος/η και βρες γρήγορα έναν μεγάλο."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Severe Bleeding",
+      "steps": [
+        "Call 112 immediately if bleeding is heavy or won't stop.",
+        "Put on gloves if available, then apply firm, direct pressure on the wound with a clean cloth.",
+        "Keep pressing firmly without lifting the cloth to check — add more layers on top if needed.",
+        "If bleeding from an arm or leg doesn't stop with pressure, apply a tourniquet 5–7 cm above the wound, not over a joint. Tighten until the bleeding stops, write down the time and don't loosen it.",
+        "Once bleeding is controlled, bandage firmly but not so tight it cuts off circulation.",
+        "Watch for shock: pale, cold, clammy skin, fast pulse, dizziness, thirst. Lay them down, cover them so they don't get cold, and give nothing to eat or drink."
+      ],
+      "note": "Never remove an object stuck in a wound — pad around it. A severed part: wrap it in damp sterile gauze, seal it in a bag and put the bag in iced water — never directly on ice."
+    },
+    "kid": {
+      "title": "A Lot of Blood",
+      "steps": [
+        "If you see a lot of blood, tell a grown-up right away or call 112.",
+        "If you must help, press a clean cloth or towel firmly on the cut.",
+        "Keep pressing — don't peek underneath!",
+        "If blood soaks through the cloth, put another one on top and press harder.",
+        "Stay calm and keep talking gently to your friend."
+      ],
+      "note": "A little blood looks like a lot — try to stay calm and get a grown-up fast."
+    }
+  },
+  "g": "life",
+  "sc": {
+    "adult": [
+      "call",
+      "pressure",
+      "dont",
+      "tourniquet",
+      "bandage",
+      "warm"
+    ],
+    "kid": [
+      "tell",
+      "pressure",
+      "dont",
+      "pressure",
+      "calm"
+    ]
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ],
+  "th": 1
+}

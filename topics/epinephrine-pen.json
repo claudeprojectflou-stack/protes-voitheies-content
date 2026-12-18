@@ -1,0 +1,73 @@
+{
+  "id": "epinephrine-pen",
+  "g": "life",
+  "th": 2,
+  "sc": {
+    "adult": [
+      "epipen",
+      "penprep",
+      "thigh",
+      "timer:3–10″",
+      "legsup",
+      "time"
+    ],
+    "kid": [
+      "epipen",
+      "tell",
+      "call",
+      "lie"
+    ]
+  },
+  "el": {
+    "adult": {
+      "title": "Αυτοέγχυση Επινεφρίνης (Αδρεναλίνης)",
+      "steps": [
+        "Χρησιμοποίησέ την αμέσως σε σημάδια αναφυλαξίας: πρήξιμο σε χείλη, γλώσσα ή λαιμό, δυσκολία στην αναπνοή, βραχνή φωνή, ζάλη ή λιποθυμία. Αν έχεις αμφιβολία, κάν' την.",
+        "Κράτα τη σφιχτά στη γροθιά, χωρίς δάχτυλο στις άκρες, και βγάλε το καπάκι ασφαλείας.",
+        "Ακούμπησε τη μύτη στο έξω μέρος του μηρού, κάθετα. Μπορεί να γίνει πάνω από τα ρούχα, όχι όμως σε τσέπη ή ραφή. Πίεσε δυνατά μέχρι το «κλικ».",
+        "Κράτα την πατημένη όσο λέει η συσκευή: 3 δευτερόλεπτα για το EpiPen, 10 για το Jext. Μετά τράβηξέ την και τρίψε απαλά το σημείο.",
+        "Κάλεσε το 112 και πες «αναφυλαξία». Ξάπλωσέ τον με τα πόδια ψηλά· αν δυσκολεύεται να αναπνεύσει, να καθίσει. Μην τον σηκώσεις όρθιο.",
+        "Σημείωσε την ώρα. Αν δεν βελτιωθεί σε 5 λεπτά, δώσε δεύτερη δόση με καινούργια συσκευή στον άλλο μηρό. Δώσε τις άδειες συσκευές στους διασώστες."
+      ],
+      "note": "Υπάρχει και επινεφρίνη σε σπρέι μύτης: ακολούθησε τις οδηγίες της συσκευασίας. Πήγαινε πάντα στο νοσοκομείο, ακόμα κι αν νιώσει καλά. Όποιος έχει συνταγή, να έχει πάντα μαζί του δύο συσκευές εντός ημερομηνίας λήξης."
+    },
+    "kid": {
+      "title": "Το Στυλό Αλλεργίας",
+      "steps": [
+        "Μερικοί φίλοι με σοβαρή αλλεργία έχουν ένα στυλό με φάρμακο για ώρα ανάγκης.",
+        "Αν πρηστεί το πρόσωπό τους ή δεν μπορούν να αναπνεύσουν, φώναξε αμέσως έναν μεγάλο να φέρει το στυλό.",
+        "Ζήτα να καλέσουν το 112, ή κάλεσέ το εσύ.",
+        "Βοήθησε να ξαπλώσει και μείνε δίπλα του μέχρι να έρθει βοήθεια."
+      ],
+      "note": "Για το EpiPen θυμήσου: «το μπλε στον ουρανό, το πορτοκαλί στον μηρό»."
+    }
+  },
+  "en": {
+    "adult": {
+      "title": "Using an Adrenaline Pen",
+      "steps": [
+        "Use it straight away for signs of anaphylaxis: swollen lips, tongue or throat, trouble breathing, a hoarse voice, dizziness or fainting. If in doubt, use it.",
+        "Hold it firmly in your fist, with no fingers over either end, and remove the safety cap.",
+        "Place the tip against the outer thigh at a right angle. It can go through clothing, but not through a pocket or seam. Press hard until it clicks.",
+        "Hold it in place as long as the device says: 3 seconds for EpiPen, 10 for Jext. Then pull it out and gently rub the spot.",
+        "Call 112 and say 'anaphylaxis'. Lay them down with legs raised; if breathing is hard, let them sit. Don't stand them up.",
+        "Note the time. If there's no improvement after 5 minutes, give a second dose with a new device in the other thigh. Give the used devices to the paramedics."
+      ],
+      "note": "Adrenaline also comes as a nasal spray: follow the instructions on the pack. Always go to hospital, even if they feel better. Anyone prescribed one should always carry two in-date devices."
+    },
+    "kid": {
+      "title": "The Allergy Pen",
+      "steps": [
+        "Some friends with a serious allergy carry a pen with medicine for emergencies.",
+        "If their face swells or they can't breathe, shout for a grown-up to bring the pen straight away.",
+        "Ask them to call 112, or call it yourself.",
+        "Help them lie down and stay with them until help comes."
+      ],
+      "note": "For EpiPen remember: blue to the sky, orange to the thigh."
+    }
+  },
+  "src": [
+    "ercfa",
+    "ifrc"
+  ]
+}
