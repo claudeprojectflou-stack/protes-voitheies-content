@@ -1,0 +1,53 @@
+{
+  "ifrc": {
+    "t": "IFRC — International First Aid, Resuscitation and Education Guidelines 2025",
+    "u": "https://www.ifrc.org/document/international-first-aid-resuscitation-and-education-guidelines"
+  },
+  "ercfa": {
+    "t": "ERC Guidelines 2025 — First Aid (ILCOR CoSTR 2025)",
+    "u": "https://doi.org/10.1016/j.resuscitation.2025.110752"
+  },
+  "ercbls": {
+    "t": "ERC Guidelines 2025 — Adult Basic Life Support",
+    "u": "https://www.cprguidelines.eu/"
+  },
+  "ercpls": {
+    "t": "ERC Guidelines 2025 — Paediatric Life Support",
+    "u": "https://www.cprguidelines.eu/"
+  },
+  "esc": {
+    "t": "ESC Guidelines 2024 — Elevated Blood Pressure and Hypertension",
+    "u": "https://www.escardio.org/Guidelines"
+  },
+  "who_ht": {
+    "t": "WHO — Guideline for the pharmacological treatment of hypertension (2021)",
+    "u": "https://www.who.int/publications/i/item/9789240033986"
+  },
+  "who_dm": {
+    "t": "WHO/IDF — Definition and diagnosis of diabetes mellitus and intermediate hyperglycaemia",
+    "u": "https://www.who.int/publications/i/item/definition-and-diagnosis-of-diabetes-mellitus-and-intermediate-hyperglycaemia"
+  },
+  "ada": {
+    "t": "ADA — Standards of Care in Diabetes 2026",
+    "u": "https://diabetesjournals.org/care/issue/49/Supplement_1"
+  },
+  "who_ox": {
+    "t": "WHO — Oxygen therapy for children / Pulse oximetry training manual",
+    "u": "https://www.who.int/publications/i/item/9789241549554"
+  },
+  "pals": {
+    "t": "Φυσιολογικοί σφυγμοί παιδιών — NCBI Bookshelf (PALS)",
+    "t_en": "Normal heart rates in children — NCBI Bookshelf (PALS)",
+    "u": "https://www.ncbi.nlm.nih.gov/books/NBK593193/"
+  },
+  "ya_car": {
+    "t": "ΥΑ Δ30/45652/2026 — Φαρμακείο αυτοκινήτου (DIN 13164:2022)",
+    "t_en": "Greek Ministerial Decision Δ30/45652/2026 — car first-aid kit (DIN 13164:2022)",
+    "u": "https://www.et.gr/"
+  },
+  "eu112": {
+    "t": "Ευρωπαϊκός αριθμός έκτακτης ανάγκης 112 — Γ.Γ. Πολιτικής Προστασίας",
+    "t_en": "European emergency number 112 — Greek Civil Protection",
+    "u": "https://www.civilprotection.gov.gr/"
+  }
+}

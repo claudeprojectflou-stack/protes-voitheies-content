@@ -1,0 +1,30 @@
+{
+  "v": 2026121801,
+  "date": "2026-12-18",
+  "changes": {
+    "el": [
+      "Όλες οι οδηγίες ελέγχθηκαν με τις διεθνείς οδηγίες IFRC 2025 και ERC 2025 (βάσει ILCOR).",
+      "Σοβαρή αιμορραγία: ίσχαιμη περίδεση όταν η πίεση δεν σταματά το αίμα, και σωστή φροντίδα για το σοκ.",
+      "Λιποθυμία: κινήσεις με τα χέρια και τα πόδια που μπορεί να την προλάβουν.",
+      "Θερμοπληξία: γρήγορη ψύξη σε κρύο νερό πριν από τη μεταφορά.",
+      "Νέα ενότητα «Πηγές» στο τέλος κάθε θέματος."
+    ],
+    "en": [
+      "All guidance was checked against the international IFRC 2025 and ERC 2025 guidelines (based on ILCOR).",
+      "Severe bleeding: a tourniquet when pressure does not stop the bleeding, and the right care for shock.",
+      "Fainting: arm and leg movements that can stop it before it happens.",
+      "Heat stroke: rapid cooling in cold water before transport.",
+      "New \"Sources\" section at the end of every topic."
+    ]
+  },
+  "topics": [
+    "severe-bleeding",
+    "fainting",
+    "heat-exhaustion",
+    "choking",
+    "heart-attack",
+    "burns",
+    "bites-stings",
+    "measure-oxygen"
+  ]
+}

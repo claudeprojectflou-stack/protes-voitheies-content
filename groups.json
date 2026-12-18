@@ -1,0 +1,94 @@
+[
+  {
+    "id": "life",
+    "el": "Απειλή για τη ζωή",
+    "en": "Life-threatening",
+    "topics": [
+      "emergency-call",
+      "unresponsive",
+      "cpr-child",
+      "choking",
+      "choking-infant",
+      "severe-bleeding",
+      "internal-bleeding",
+      "chest-abdomen",
+      "heart-attack",
+      "stroke",
+      "allergic-reaction",
+      "epinephrine-pen",
+      "drowning",
+      "electric-shock"
+    ]
+  },
+  {
+    "id": "injury",
+    "el": "Τραυματισμοί",
+    "en": "Injuries",
+    "topics": [
+      "cuts-scrapes",
+      "burns",
+      "nosebleed",
+      "fractures",
+      "dislocation",
+      "sprains",
+      "head-injury",
+      "spinal",
+      "foreign-body",
+      "bites-stings"
+    ]
+  },
+  {
+    "id": "illness",
+    "el": "Ξαφνική αδιαθεσία",
+    "en": "Sudden illness",
+    "topics": [
+      "fainting",
+      "seizure",
+      "low-sugar",
+      "high-sugar",
+      "mild-allergy",
+      "asthma",
+      "poisoning",
+      "co-smoke"
+    ]
+  },
+  {
+    "id": "env",
+    "el": "Ζέστη, κρύο & περιβάλλον",
+    "en": "Heat, cold & outdoors",
+    "topics": [
+      "heat-exhaustion",
+      "hypothermia"
+    ]
+  },
+  {
+    "id": "prep",
+    "el": "Προετοιμασία & πρόληψη",
+    "en": "Be prepared",
+    "topics": [
+      "first-aid-kit"
+    ]
+  },
+  {
+    "id": "kit",
+    "el": "Φαρμακείο",
+    "en": "First-aid kit",
+    "topics": [
+      "kit-home",
+      "kit-car",
+      "kit-outdoor",
+      "kit-kids",
+      "kit-meds"
+    ]
+  },
+  {
+    "id": "measure",
+    "el": "Μετρήσεις: τι είναι φυσιολογικό",
+    "en": "Readings: what is normal",
+    "topics": [
+      "measure-heart",
+      "measure-sugar",
+      "measure-oxygen"
+    ]
+  }
+]
